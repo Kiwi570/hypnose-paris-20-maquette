@@ -1,0 +1,86 @@
+{
+  "client": "Hypnose Paris 20",
+  "activite": "santé",
+  "direction": "Suivez la lumière",
+  "date": "2026-12-11T16:30:15.529Z",
+  "images": [
+    {
+      "nom": "grok/domaine-bien-etre",
+      "fichier": "domaine-bien-etre.jpg",
+      "page": "index",
+      "emplacement": "Accueil et Accompagnements · carte « Bien-être » (stress, sommeil, estime de soi)",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Macro close-up of a crumpled white linen pillow and a folded wool blanket at dawn, a ceramic cup of herbal tea with a thin wisp of steam on a pale wooden stool beside it, low raking light drawing long soft folds and deep shadows, almost monochrome, tactile, no people. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, quiet, intimate, reassuring evening calm mood, palette of deep slate green-black (#0f1a1d), dark teal-grey (#172629), soft pearl (#eef1ee) and a single warm peach glow (#ffad8a), a single warm low light source in a dim space, soft falloff into deep shadow, tactile linen, matte plaster, pale wood, wool, ceramic, set in a calm private home interior on a late autumn evening, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/domaine-comportement",
+      "fichier": "domaine-comportement.jpg",
+      "page": "index",
+      "emplacement": "Accueil et Accompagnements · carte « Changer un comportement » (phobies, tabac, poids, peau)",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Macro close-up of a tall window flung open, a sheer white curtain lifting in a light breeze, a small green plant on the sill, fresh morning air, low raking light drawing long soft folds and deep shadows, almost monochrome, tactile, no people. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, quiet, intimate, reassuring evening calm mood, palette of deep slate green-black (#0f1a1d), dark teal-grey (#172629), soft pearl (#eef1ee) and a single warm peach glow (#ffad8a), a single warm low light source in a dim space, soft falloff into deep shadow, tactile linen, matte plaster, pale wood, wool, ceramic, set in a calm private home interior on a late autumn evening, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/domaine-difficultes",
+      "fichier": "domaine-difficultes.jpg",
+      "page": "index",
+      "emplacement": "Accueil et Accompagnements · carte « Traverser une épreuve » (deuil, séparation, traumatismes)",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Macro close-up of a small loose bouquet of wild meadow flowers in a plain glass of water on a windowsill, warm late golden light, gentle and consoling, low raking light drawing long soft folds and deep shadows, almost monochrome, tactile, no people. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, quiet, intimate, reassuring evening calm mood, palette of deep slate green-black (#0f1a1d), dark teal-grey (#172629), soft pearl (#eef1ee) and a single warm peach glow (#ffad8a), a single warm low light source in a dim space, soft falloff into deep shadow, tactile linen, matte plaster, pale wood, wool, ceramic, set in a calm private home interior on a late autumn evening, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/domaine-performances",
+      "fichier": "domaine-performances.jpg",
+      "page": "index",
+      "emplacement": "Accueil et Accompagnements · carte « Se préparer, performer » (concentration, trac, mémorisation)",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Macro close-up of an empty small theatre stage seen from the wings, one soft warm spotlight circle on the bare wooden floor, dark velvet curtain edge in the foreground, calm and inviting, low raking light drawing long soft folds and deep shadows, almost monochrome, tactile, no people. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial health photography, calm minimal composition, quiet, intimate, reassuring evening calm mood, palette of deep slate green-black (#0f1a1d), dark teal-grey (#172629), soft pearl (#eef1ee) and a single warm peach glow (#ffad8a), a single warm low light source in a dim space, soft falloff into deep shadow, tactile linen, matte plaster, pale wood, wool, ceramic, set in a calm private home interior on a late autumn evening, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/accompagnements-ouverture",
+      "fichier": "accompagnements-ouverture.jpg",
+      "page": "accompagnements",
+      "emplacement": "Accompagnements · ouverture",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "texture",
+      "pieges": [],
+      "consigne": "Macro photograph of a single drop of warm peach-coloured ink blooming slowly in perfectly clear water against a deep dark slate background, delicate swirling tendrils and soft cloud shapes on the right, plenty of calm empty dark space on the left. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, quiet, intimate, reassuring evening calm mood, palette of deep slate green-black (#0f1a1d), dark teal-grey (#172629), soft pearl (#eef1ee) and a single warm peach glow (#ffad8a), a single warm low light source in a dim space, soft falloff into deep shadow, tactile linen, matte plaster, pale wood, wool, ceramic, set in a calm private home interior on a late autumn evening, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/404",
+      "fichier": "404.jpg",
+      "page": "404",
+      "emplacement": "Page introuvable · image de tête",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "Calm horizon line over perfectly still water at dawn, light mist, the horizon very slightly tilted to suggest a loss of balance, no people, no boats, no buildings. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, quiet, intimate, reassuring evening calm mood, palette of deep slate green-black (#0f1a1d), dark teal-grey (#172629), soft pearl (#eef1ee) and a single warm peach glow (#ffad8a), a single warm low light source in a dim space, soft falloff into deep shadow, tactile linen, matte plaster, pale wood, wool, ceramic, set in a calm private home interior on a late autumn evening, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

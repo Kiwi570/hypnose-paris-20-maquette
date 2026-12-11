@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="fr" data-v="2" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L&#39;hypnose et la séance · Hypnose Paris 20</title>
+<meta name="description" content="Ce qu&#39;est l&#39;hypnose, comment se passe une séance, combien de séances, le tarif (100 €), la visio et la charte éthique de Laurie Le Borgès.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://hypnose-paris-20-maquette.vercel.app/hypnose">
+<style>:root{--fond:#0f1a1d;--texte:#eef1ee;--voile-fond:#0f1a1d;--ouverture-fond:#0b1416;--menu-fond:#0f1a1d}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/noto-serif-display-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/albert-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<style>@font-face{font-family:'Noto Serif Display';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Albert Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Titres secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Texte secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
+<meta name="theme-color" content="#0f1a1d">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hypnose Paris 20">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="L&#39;hypnose et la séance · Hypnose Paris 20">
+<meta property="og:description" content="Ce qu&#39;est l&#39;hypnose, comment se passe une séance, combien de séances, le tarif (100 €), la visio et la charte éthique de Laurie Le Borgès.">
+<meta property="og:url" content="https://hypnose-paris-20-maquette.vercel.app/hypnose">
+<meta property="og:image" content="https://hypnose-paris-20-maquette.vercel.app/assets/partage/hypnose-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La salle du cabinet d&#39;hypnose, rue de la Mare">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Hypnose Paris 20 · Laurie Le Borgès","url":"https://hypnose-paris-20-maquette.vercel.app/","telephone":"+33683980124","email":"contact@hypnose-paris-20.com","priceRange":"100 € la séance","address":{"@type":"PostalAddress","streetAddress":"76 rue de la Mare","postalCode":"75020","addressLocality":"Paris","addressCountry":"FR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"20:00"}],"description":"Hypnose ericksonienne et EMDR-RITMO à Paris 20e, au cabinet ou en visio, avec Laurie Le Borgès, hypnothérapeute certifiée EMDR."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>L&#39;hypnose et la séance</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">Hypnose Paris 20</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Hypnose et EMDR-RITMO · Paris 20e</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Hypnose Paris 20" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="36" height="36"><span>Hypnose Paris 20</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/hypnose" data-libelle="L&#39;hypnose et la séance" aria-current="page">L&#39;hypnose et la séance</a></li><li><a href="/emdr" data-libelle="EMDR-RITMO">EMDR-RITMO</a></li><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#reserver" data-libelle="Contact">Réserver</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/hypnose" class="menu-lien" data-libelle="L&#39;hypnose et la séance" aria-current="page">L&#39;hypnose et la séance</a></li><li style="--i:2"><a href="/emdr" class="menu-lien" data-libelle="EMDR-RITMO">EMDR-RITMO</a></li><li style="--i:3"><a href="/accompagnements" class="menu-lien" data-libelle="Accompagnements">Accompagnements</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33683980124">Appeler 06 83 98 01 24</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="tete tete--scindee ecran" id="debut">
+  <div class="tete-texte">
+    <p class="surtitre tete-suite" data-anime="gsap">L&#39;hypnose et la séance</p>
+    <h1 class="tete-titre" data-anime="gsap"><span class="ligne-masque"><span class="tete-ligne">Une attention tournée</span></span><span class="ligne-masque"><span class="tete-ligne">vers l’intérieur.</span></span></h1>
+    <p class="tete-intro tete-suite masque-ecran-bas" data-anime="gsap">Séances individuelles, pour adultes et adolescents, au cabinet ou en visio. Vous gardez le contrôle du début à la fin : voici comment elles se passent.</p>
+    <p class="tete-actions tete-suite" data-anime="gsap"><a class="bouton" href="https://calendly.com/hypnose-paris-20" target="_blank" rel="noopener" aria-label="Réserver une séance en ligne (Calendly, nouvel onglet)" data-action-principale data-survol="magnetique">Réserver une séance<span class="fleche" aria-hidden="true">↗</span></a></p>
+    <p class="tete-info tete-suite" data-anime="gsap" data-info-cle>Environ 1 h · 100 € la séance</p>
+  </div>
+  <div class="tete-photo" data-iris-centre>
+    <figure class="media tete-media" data-prioritaire data-fx="zoom" style="--cadrage:55% 50%">
+  <picture>
+    <img src="/assets/images/cabinet-salle-1168.webp" srcset="/assets/images/cabinet-salle-480.webp 480w, /assets/images/cabinet-salle-640.webp 640w, /assets/images/cabinet-salle-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 48vw" alt="La salle du cabinet : mur de pierre, grande fenêtre, fauteuils et plantes" width="1168" height="778" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="quoi conteneur" id="quoi">
+  <div class="quoi-texte">
+    <h2 data-anime="lignes">Qu&#39;est-ce que l&#39;hypnose ?</h2>
+    <p data-anime>Un état d&#39;attention intérieure que chacun vit au quotidien, plongé dans un livre ou au volant sur une route connue. En séance, cet état devient un espace de travail, guidé avec douceur et à l&#39;écoute de ce que vous vivez.</p>
+  </div>
+  <div class="quoi-controle">
+    <h3>Vous gardez le contrôle</h3>
+    <ul class="cles" data-anime="cascade">
+      <li><strong>Vous restez conscient</strong><span>Vous entendez, vous vous souvenez.</span></li><li><strong>Vous pouvez parler et bouger</strong><span>Rien n&#39;est figé, rien n&#39;est imposé.</span></li><li><strong>Vous pouvez interrompre</strong><span>À tout moment, d&#39;un mot.</span></li>
+    </ul>
+  </div>
+</section>
+<section class="deroule fond-perle" id="deroule">
+  <div class="conteneur deroule-grille">
+    <div class="deroule-tete">
+      <p class="surtitre">Le déroulé</p>
+      <h2 data-anime="lignes">De la première séance à la dernière</h2>
+      <p class="section-texte" data-anime>En moyenne 3 à 5 séances, espacées d&#39;environ deux semaines. Le nombre varie selon chacun, et aucun rendez-vous n&#39;est imposé.</p>
+    </div>
+    <div class="etapes-cadre" data-visuel>
+    <span class="etapes-fil" aria-hidden="true"><span class="etapes-fil-rempli"></span><span class="point etapes-point" data-effet="fil-etapes"></span></span>
+    <ol class="etapes">
+      <li class="etape"><p class="etape-num">Étape 1</p><h3>La première séance</h3><p>Vous dites ce qui vous amène, et vous définissez ensemble un objectif adapté. Puis vous découvrez l&#39;état d&#39;hypnose par des tests simples : vous restez conscient, et vous pouvez interrompre.</p></li><li class="etape"><p class="etape-num">Étape 2</p><h3>L&#39;état d&#39;hypnose</h3><p>Environ 30 à 40 minutes, en trois temps : l&#39;induction, le travail sur le sujet, le retour à l&#39;état ordinaire. Un échange suit si vous le souhaitez.</p></li><li class="etape"><p class="etape-num">Étape 3</p><h3>Les séances de suivi</h3><p>Un bilan de ce qui a bougé depuis la fois précédente, puis l&#39;objectif s&#39;ajuste. Parfois, une autre question apparaît.</p></li><li class="etape"><p class="etape-num">Étape 4</p><h3>Entre les séances</h3><p>De petits exercices à faire chez vous : une part essentielle du travail.</p></li><li class="etape"><p class="etape-num">Étape 5</p><h3>La séance de conclusion</h3><p>Pour stabiliser ce qui a changé, et parfois apprendre l&#39;auto-hypnose, pour continuer seul.</p></li>
+    </ol>
+    </div>
+  </div>
+</section>
+<section class="rythme fond-nuit" id="rythme">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Le rythme d&#39;un accompagnement</h2>
+    <ol class="semaines" data-visuel aria-label="Exemple de rythme sur dix semaines, à titre d&#39;illustration : une séance toutes les deux semaines environ.">
+      <li class="semaine semaine--seance" style="--i:0" data-effet="rythme-semaines"><span class="semaine-num">sem. 1</span><span class="semaine-pastille" aria-hidden="true"></span></li><li class="semaine" style="--i:1" data-effet="rythme-semaines"><span class="semaine-num">sem. 2</span><span class="semaine-pastille" aria-hidden="true"></span></li><li class="semaine semaine--seance" style="--i:2" data-effet="rythme-semaines"><span class="semaine-num">sem. 3</span><span class="semaine-pastille" aria-hidden="true"></span></li><li class="semaine" style="--i:3" data-effet="rythme-semaines"><span class="semaine-num">sem. 4</span><span class="semaine-pastille" aria-hidden="true"></span></li><li class="semaine semaine--seance" style="--i:4" data-effet="rythme-semaines"><span class="semaine-num">sem. 5</span><span class="semaine-pastille" aria-hidden="true"></span></li><li class="semaine" style="--i:5" data-effet="rythme-semaines"><span class="semaine-num">sem. 6</span><span class="semaine-pastille" aria-hidden="true"></span></li><li class="semaine semaine--seance" style="--i:6" data-effet="rythme-semaines"><span class="semaine-num">sem. 7</span><span class="semaine-pastille" aria-hidden="true"></span></li><li class="semaine" style="--i:7" data-effet="rythme-semaines"><span class="semaine-num">sem. 8</span><span class="semaine-pastille" aria-hidden="true"></span></li><li class="semaine semaine--seance" style="--i:8" data-effet="rythme-semaines"><span class="semaine-num">sem. 9</span><span class="semaine-pastille" aria-hidden="true"></span></li><li class="semaine" style="--i:9" data-effet="rythme-semaines"><span class="semaine-num">sem. 10</span><span class="semaine-pastille" aria-hidden="true"></span></li>
+    </ol>
+    <p class="rythme-legende">Exemple de rythme sur dix semaines, à titre d&#39;illustration : une séance toutes les deux semaines environ.</p>
+  </div>
+</section>
+<section class="recherche conteneur" id="recherche">
+  <p class="recherche-chiffre chiffres" data-visuel><span data-compteur="52">52</span></p>
+  <div>
+    <p class="recherche-legende">essais cliniques analysés par l&#39;Inserm en 2015</p>
+    <h2 data-anime="lignes">Ce que dit la recherche</h2>
+    <p data-anime>En 2015, une expertise de l&#39;Inserm a analysé 52 essais cliniques sur l&#39;hypnose. Elle lui reconnaît un intérêt pendant une anesthésie ou une sédation et dans le syndrome du côlon irritable, en soulignant des risques très limités. La même expertise juge l&#39;EMDR efficace dans l&#39;état de stress post-traumatique de l&#39;adulte.</p>
+    <p class="garde" data-anime>L&#39;hypnose est une aide, pas un remède miracle : elle ne remplace pas un avis médical ni un traitement en cours.</p>
+  </div>
+</section>
+<section class="tarifs fond-perle" id="tarifs">
+  <div class="conteneur tarifs-grille">
+    <div>
+      <h2 data-anime="lignes">Tarif et paiement</h2>
+      <p class="tarifs-prix chiffres" data-prix>100 €</p>
+      <p class="tarifs-legende">la séance d&#39;environ 1 h, au cabinet ou en visio</p>
+    </div>
+    <ul class="tarifs-liste" data-anime="cascade">
+      <li>Carte bancaire, Lydia, Wero, espèces ou chèque.</li>
+      <li>Certaines mutuelles remboursent une partie des séances : renseignez-vous auprès de la vôtre.</li>
+      <li>Une séance annulée ou reportée moins de 48 h avant est due, sauf cas de force majeure.</li>
+    </ul>
+  </div>
+</section>
+<section class="visio-section conteneur" id="visio">
+  <div class="visio" data-visuel aria-hidden="true"><div class="visio-ecran"><span class="visio-rail"></span><span class="point visio-point" data-effet="visio-ecran"></span></div><div class="visio-socle"></div></div>
+  <div>
+    <h2 data-anime="lignes">En visio, chez vous</h2>
+    <p data-anime>La séance se déroule comme au cabinet, avec quelques adaptations. Prévoyez un endroit calme et confortable, et une bonne connexion internet.</p>
+    <h3>Pour qui ?</h3>
+    <ul class="liste-points" data-anime="cascade">
+      <li>Quand sortir de chez soi est difficile, par exemple en cas de problème physique ou d&#39;agoraphobie.</li><li>En cas d&#39;imprévu ou de contraintes personnelles ou professionnelles.</li><li>Pour gagner du temps, sans trajet.</li><li>Pour garder un suivi régulier en étant expatrié, en déplacement ou loin de Paris.</li>
+    </ul>
+  </div>
+</section>
+<section class="charte fond-nuit" id="charte">
+  <div class="conteneur charte-grille">
+    <div class="charte-tete">
+      <p class="surtitre">Charte éthique</p>
+      <h2 data-anime="lignes">Sept engagements</h2>
+      <p class="section-texte" data-anime>La charte de Laurie s&#39;aligne sur celle du Syndicat des Métiers de l&#39;Hypnose (SDMH), dont elle est adhérente. Avant la première séance, vous recevez une information claire sur l&#39;accompagnement et ses limites, et vous donnez votre consentement.</p>
+    </div>
+    <div class="charte-liste" data-anime="cascade">
+      <details class="engagement"><summary>Une démarche complémentaire, pas médicale</summary><p>Ni diagnostic, ni prescription, ni traitement. Laurie oriente vers un médecin ou un professionnel de santé quand c&#39;est nécessaire, et encourage à poursuivre un suivi médical en cours.</p></details><details class="engagement"><summary>Le respect de chacun</summary><p>Chaque personne est accueillie sans discrimination (origine, genre, croyance, orientation, situation), sans pression ni influence, sans jugement.</p></details><details class="engagement"><summary>Pas de garantie de résultat</summary><p>Une obligation de moyens : le résultat dépend de chacun et de son parcours, et plusieurs séances sont souvent utiles.</p></details><details class="engagement"><summary>La confidentialité</summary><p>Ce qui est partagé reste confidentiel ; les données sont conservées de façon sécurisée et jamais divulguées sans consentement, sauf obligation légale. Signalez les informations médicales utiles (traitements, antécédents, consommations).</p></details><details class="engagement"><summary>Une communication claire</summary><p>Tarifs et durée annoncés honnêtement, sans promesse irréaliste, et une présentation fidèle de la pratique.</p></details><details class="engagement"><summary>La formation continue</summary><p>Se former régulièrement et suivre l&#39;évolution du domaine.</p></details><details class="engagement"><summary>Annulations et paiements</summary><p>Une séance réalisée est due. Une annulation ou un report à moins de 48 h est dû, sauf force majeure. Les séances payées d&#39;avance et non réalisées peuvent être remboursées sur demande.</p></details>
+    </div>
+  </div>
+</section>
+<section class="carte-fin conteneur" id="fin">
+  <div class="carte-fin-interieur">
+    <span class="point carte-fin-point" aria-hidden="true" data-effet="lumiere-revient"></span>
+    <div>
+      <h2 data-anime="lignes">On commence quand vous voulez.</h2>
+      <p data-anime>100 € la séance d&#39;environ 1 h, au cabinet ou en visio.</p>
+    </div>
+    <p class="carte-fin-actions"><a class="bouton" href="https://calendly.com/hypnose-paris-20" target="_blank" rel="noopener" aria-label="Réserver une séance en ligne (Calendly, nouvel onglet)">Réserver une séance<span class="fleche" aria-hidden="true">↗</span></a> <a href="/emdr" class="lien-fleche" data-libelle="EMDR-RITMO">Découvrir l&#39;EMDR-RITMO</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p><strong>Hypnose Paris 20</strong><br>Laurie Le Borgès · Hypnothérapeute certifiée EMDR · formatrice</p>
+      <p>76 rue de la Mare, 75020 Paris<br><a href="tel:+33683980124">06 83 98 01 24</a><br><a href="mailto:contact@hypnose-paris-20.com">contact@hypnose-paris-20.com</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/hypnose" data-libelle="L&#39;hypnose et la séance" aria-current="page">L&#39;hypnose et la séance</a></li><li><a href="/emdr" data-libelle="EMDR-RITMO">EMDR-RITMO</a></li><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Pratique</strong></p>
+      <p>Du lundi au vendredi, de 8 h à 20 h<br>Cabinet ouvert à toutes et à tous, sans discrimination.</p>
+      <ul>
+        <li><a href="https://calendly.com/hypnose-paris-20" target="_blank" rel="noopener" aria-label="Réserver une séance en ligne (Calendly, nouvel onglet)">Réserver en ligne ↗</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur"><p class="pied-garde">L&#39;hypnose ne remplace pas un avis médical. Laurie Le Borgès n&#39;est ni médecin, ni psychologue, ni psychothérapeute.</p></div>
+  <div class="conteneur pied-bas"><ul class="pied-mentions"><li>Mentions légales : à compléter</li><li>Politique de confidentialité : à compléter</li></ul><p>Maquette de démonstration : formulaire et réservation simulés.</p><p>© Laurie Le Borgès · Hypnose Paris 20</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33683980124">Appeler</a>
+  <a class="bouton" href="/contact#reserver" data-libelle="Contact">Réserver</a>
+</div>
+</body>
+</html>

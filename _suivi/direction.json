@@ -1,0 +1,13 @@
+{
+  "nom": "Suivez la lumière",
+  "client": "Hypnose Paris 20",
+  "ambiance": "quiet, intimate, reassuring evening calm",
+  "palette": "deep slate green-black (#0f1a1d), dark teal-grey (#172629), soft pearl (#eef1ee) and a single warm peach glow (#ffad8a)",
+  "lumiere": "a single warm low light source in a dim space, soft falloff into deep shadow",
+  "matieres": "linen, matte plaster, pale wood, wool, ceramic",
+  "saison": "a late autumn evening",
+  "lieu": "a calm private home interior",
+  "sujet": "a calm still life in warm low light",
+  "lieux_reels": ["Paris", "Paris 20e", "rue de la Mare", "Belleville", "Jourdain", "Pyrénées", "Couronnes", "Ménilmontant"],
+  "lieu_du_client": ["cabinet", "therapy room", "consulting room", "office", "practice room", "salle de consultation", "divan", "couch"]
+}

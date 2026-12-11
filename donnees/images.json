@@ -1,0 +1,855 @@
+{
+  "laurie-fauteuil": {
+    "nom": "laurie-fauteuil",
+    "source": "recu/hypnose-paris-20-laurie.jpg",
+    "role": "ouverture",
+    "alt": "Laurie Le Borgès, hypnothérapeute, assise dans un fauteuil bleu devant un mur de pierre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9a27037e35ec913f",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "49% 42%"
+    },
+    "cadrage": "49% 47%",
+    "sujet": {
+      "x": 26.9,
+      "y": 26.8,
+      "l": 44.4,
+      "h": 46.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.62,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.5,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "laurie-fauteuil-640.webp",
+      "laurie-fauteuil-960.webp",
+      "laurie-fauteuil-1280.webp",
+      "laurie-fauteuil-mobile-640.webp",
+      "laurie-fauteuil-mobile-1080.webp"
+    ],
+    "poids": {
+      "laurie-fauteuil-640.webp": 32798,
+      "laurie-fauteuil-960.webp": 59358,
+      "laurie-fauteuil-1280.webp": 87176,
+      "laurie-fauteuil-mobile-640.webp": 33656,
+      "laurie-fauteuil-mobile-1080.webp": 71314
+    },
+    "media": "c.media({ nom: 'laurie-fauteuil', alt: \"Laurie Le Borgès, hypnothérapeute, assise dans un fauteuil bleu devant un mur de pierre\", cadrage: '49% 47%', cadrageMobile: '49% 42%', sizes: '100vw', priorite: true })"
+  },
+  "laurie-debout": {
+    "nom": "laurie-debout",
+    "source": "recu/laurie-borges-hypnose-paris.jpg",
+    "role": "portrait",
+    "alt": "Laurie Le Borgès debout dans l’embrasure d’une porte",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "58ef4f5d069d3738",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      784
+    ],
+    "mobile": null,
+    "cadrage": "57% 46%",
+    "sujet": {
+      "x": 38.9,
+      "y": 26.3,
+      "l": 34.7,
+      "h": 73.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.76,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.47,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 334,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "laurie-debout-480.webp",
+      "laurie-debout-640.webp",
+      "laurie-debout-784.webp"
+    ],
+    "poids": {
+      "laurie-debout-480.webp": 19162,
+      "laurie-debout-640.webp": 31794,
+      "laurie-debout-784.webp": 44636
+    },
+    "media": "c.media({ nom: 'laurie-debout', alt: \"Laurie Le Borgès debout dans l’embrasure d’une porte\", cadrage: '57% 46%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "cabinet-salle": {
+    "nom": "cabinet-salle",
+    "source": "recu/seance-hypnose-paris-20.jpg",
+    "role": "carte-service",
+    "alt": "La salle du cabinet : mur de pierre, fenêtre, fauteuils et plantes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "bba82c1a29681577",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "61% 44%",
+    "sujet": {
+      "x": 47.1,
+      "y": 19.8,
+      "l": 32.4,
+      "h": 49.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cabinet-salle-480.webp",
+      "cabinet-salle-640.webp",
+      "cabinet-salle-1168.webp"
+    ],
+    "poids": {
+      "cabinet-salle-480.webp": 26214,
+      "cabinet-salle-640.webp": 44262,
+      "cabinet-salle-1168.webp": 123836
+    },
+    "media": "c.media({ nom: 'cabinet-salle', alt: \"La salle du cabinet : mur de pierre, fenêtre, fauteuils et plantes\", cadrage: '61% 44%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })",
+    "photo_du_lieu": true
+  },
+  "cabinet-fauteuils": {
+    "nom": "cabinet-fauteuils",
+    "source": "recu/cabinet-hypnose-paris-20-2.jpg",
+    "role": "carte-service",
+    "alt": "Deux fauteuils face à face dans le cabinet, devant le mur de pierre",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "263b54d25cfdeca5",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 24.2,
+      "y": 39.7,
+      "l": 54,
+      "h": 29.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.49,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.47,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 240,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cabinet-fauteuils-480.webp",
+      "cabinet-fauteuils-640.webp",
+      "cabinet-fauteuils-1168.webp"
+    ],
+    "poids": {
+      "cabinet-fauteuils-480.webp": 50964,
+      "cabinet-fauteuils-640.webp": 85658,
+      "cabinet-fauteuils-1168.webp": 219644
+    },
+    "media": "c.media({ nom: 'cabinet-fauteuils', alt: \"Deux fauteuils face à face dans le cabinet, devant le mur de pierre\", cadrage: '50% 55%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })",
+    "photo_du_lieu": true
+  },
+  "cabinet-fenetre": {
+    "nom": "cabinet-fenetre",
+    "source": "recu/visuel-cabinet-hypnose-paris.jpg",
+    "role": "carte-service",
+    "alt": "Le cabinet vu depuis l’entrée, fauteuils et grande fenêtre",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "629a6dda06b003de",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "56% 50%",
+    "sujet": {
+      "x": 38.2,
+      "y": 30.8,
+      "l": 36.8,
+      "h": 37.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.53,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 93,
+      "width": 1080,
+      "height": 1350,
+      "source": [
+        1080,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,08 fois (source de 1080 px après recadrage)"
+    ],
+    "fichiers": [
+      "cabinet-fenetre-480.webp",
+      "cabinet-fenetre-640.webp",
+      "cabinet-fenetre-1168.webp"
+    ],
+    "poids": {
+      "cabinet-fenetre-480.webp": 30214,
+      "cabinet-fenetre-640.webp": 44124,
+      "cabinet-fenetre-1168.webp": 87104
+    },
+    "media": "c.media({ nom: 'cabinet-fenetre', alt: \"Le cabinet vu depuis l’entrée, fauteuils et grande fenêtre\", cadrage: '56% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })",
+    "photo_du_lieu": true
+  },
+  "label-arche": {
+    "nom": "label-arche",
+    "source": "recu/arche-hypnose-certification-praticien.jpg",
+    "role": "logo-client",
+    "alt": "Praticien recommandé par ARCHE Formation",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "98d54f9b4717a712",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "label-arche-160.webp",
+      "label-arche-320.webp"
+    ],
+    "poids": {
+      "label-arche-160.webp": 5732,
+      "label-arche-320.webp": 13798
+    },
+    "media": "c.media({ nom: 'label-arche', alt: \"Praticien recommandé par ARCHE Formation\", sizes: '160px' })"
+  },
+  "grok/domaine-bien-etre": {
+    "nom": "grok/domaine-bien-etre",
+    "source": "recu/grok/domaine-bien-etre.jpg",
+    "role": "carte-service",
+    "alt": "Oreiller de lin et tasse de tisane fumante dans la lumière du matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "9287141a4f0ad212",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "30% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 21.3,
+      "l": 86.4,
+      "h": 60
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.87,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.51,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.34,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 288,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/domaine-bien-etre-480.webp",
+      "grok/domaine-bien-etre-640.webp",
+      "grok/domaine-bien-etre-1168.webp"
+    ],
+    "poids": {
+      "grok/domaine-bien-etre-480.webp": 16798,
+      "grok/domaine-bien-etre-640.webp": 25200,
+      "grok/domaine-bien-etre-1168.webp": 54628
+    },
+    "media": "c.media({ nom: 'grok/domaine-bien-etre', alt: \"Oreiller de lin et tasse de tisane fumante dans la lumière du matin\", cadrage: '30% 51%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/domaine-comportement": {
+    "nom": "grok/domaine-comportement",
+    "source": "recu/grok/domaine-comportement.jpg",
+    "role": "carte-service",
+    "alt": "Fenêtre ouverte, voilage soulevé par la brise",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b401427db2885293",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "64% 50%",
+    "sujet": {
+      "x": 40.9,
+      "y": 0.9,
+      "l": 50,
+      "h": 97.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.81,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.47,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 40,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/domaine-comportement-480.webp",
+      "grok/domaine-comportement-640.webp",
+      "grok/domaine-comportement-1168.webp"
+    ],
+    "poids": {
+      "grok/domaine-comportement-480.webp": 17382,
+      "grok/domaine-comportement-640.webp": 28682,
+      "grok/domaine-comportement-1168.webp": 76968
+    },
+    "media": "c.media({ nom: 'grok/domaine-comportement', alt: \"Fenêtre ouverte, voilage soulevé par la brise\", cadrage: '64% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/domaine-difficultes": {
+    "nom": "grok/domaine-difficultes",
+    "source": "recu/grok/domaine-difficultes.jpg",
+    "role": "carte-service",
+    "alt": "Petit bouquet de fleurs des champs dans un verre d'eau, lumière dorée",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "73d044c3f89ab9f4",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "56% 58%",
+    "sujet": {
+      "x": 27.3,
+      "y": 28.7,
+      "l": 59.1,
+      "h": 56.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.91,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.68,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 288,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/domaine-difficultes-480.webp",
+      "grok/domaine-difficultes-640.webp",
+      "grok/domaine-difficultes-1168.webp"
+    ],
+    "poids": {
+      "grok/domaine-difficultes-480.webp": 22634,
+      "grok/domaine-difficultes-640.webp": 34598,
+      "grok/domaine-difficultes-1168.webp": 73512
+    },
+    "media": "c.media({ nom: 'grok/domaine-difficultes', alt: \"Petit bouquet de fleurs des champs dans un verre d'eau, lumière dorée\", cadrage: '56% 58%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/domaine-performances": {
+    "nom": "grok/domaine-performances",
+    "source": "recu/grok/domaine-performances.jpg",
+    "role": "carte-service",
+    "alt": "Scène vide, un cercle de lumière chaude sur le plancher",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "5c970410b8a59f22",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "60% 54%",
+    "sujet": {
+      "x": 31.8,
+      "y": 51.3,
+      "l": 59.1,
+      "h": 18.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.94,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.83,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.65,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.6,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 288,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/domaine-performances-480.webp",
+      "grok/domaine-performances-640.webp",
+      "grok/domaine-performances-1168.webp"
+    ],
+    "poids": {
+      "grok/domaine-performances-480.webp": 7400,
+      "grok/domaine-performances-640.webp": 12456,
+      "grok/domaine-performances-1168.webp": 36672
+    },
+    "media": "c.media({ nom: 'grok/domaine-performances', alt: \"Scène vide, un cercle de lumière chaude sur le plancher\", cadrage: '60% 54%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/accompagnements-ouverture": {
+    "nom": "grok/accompagnements-ouverture",
+    "source": "recu/grok/accompagnements-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Goutte d'encre pêche qui s'épanouit dans l'eau sombre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "a2efee4e705b3c4c",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "51% 50%"
+    },
+    "cadrage": "66% 50%",
+    "sujet": {
+      "x": 50,
+      "y": 22.2,
+      "l": 31.3,
+      "h": 55.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.97,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.78,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.75,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.51,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accompagnements-ouverture-640.webp",
+      "grok/accompagnements-ouverture-1280.webp",
+      "grok/accompagnements-ouverture-1920.webp",
+      "grok/accompagnements-ouverture-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/accompagnements-ouverture-640.webp": 7142,
+      "grok/accompagnements-ouverture-1280.webp": 20668,
+      "grok/accompagnements-ouverture-1920.webp": 36402,
+      "grok/accompagnements-ouverture-mobile-640.webp": 30102
+    },
+    "media": "c.media({ nom: 'grok/accompagnements-ouverture', alt: \"Goutte d'encre pêche qui s'épanouit dans l'eau sombre\", cadrage: '66% 50%', cadrageMobile: '51% 50%', sizes: '100vw', priorite: true })"
+  },
+  "grok/404": {
+    "nom": "grok/404",
+    "source": "recu/grok/404.jpg",
+    "role": "404",
+    "alt": "Horizon légèrement penché sur une eau immobile à l'aube",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "ffd07053846a15b3",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 52%"
+    },
+    "cadrage": "60% 52%",
+    "sujet": {
+      "x": 37.5,
+      "y": 33.3,
+      "l": 46.9,
+      "h": 50
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.82,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.74,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.54,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.52,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "grok/404-640.webp",
+      "grok/404-1280.webp",
+      "grok/404-1600.webp",
+      "grok/404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/404-640.webp": 7064,
+      "grok/404-1280.webp": 22888,
+      "grok/404-1600.webp": 34138,
+      "grok/404-mobile-640.webp": 8476
+    },
+    "media": "c.media({ nom: 'grok/404', alt: \"Horizon légèrement penché sur une eau immobile à l'aube\", cadrage: '60% 52%', cadrageMobile: '50% 52%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}

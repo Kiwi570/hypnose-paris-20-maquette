@@ -1,0 +1,6320 @@
+{
+  "dossier": "/Users/paul/Downloads/hypnose-paris-20-recu",
+  "date": "2026-12-11T16:17:52.316Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg",
+    "planche-3.jpg",
+    "planche-4.jpg",
+    "planche-5.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "trichotillomanie-comment-s-sortir.jpg",
+      "nom": "trichotillomanie-comment-s-sortir",
+      "drapeau": "autre",
+      "largeur": 1936,
+      "hauteur": 2000,
+      "ratio": "0.97",
+      "ratio_valeur": 0.968,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 490662,
+      "transparence": false,
+      "sujet": {
+        "x": 29.4,
+        "y": 10.3,
+        "l": 30.9,
+        "h": 36.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        29
+      ],
+      "cadrage_css": "44% 29%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        }
+      ],
+      "qualite": {
+        "nettete": 18.2,
+        "bruit": 0.85,
+        "compression": 1.22,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "810104069c9c9c92",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "fomo-peur-rater-quelque.jpg",
+      "nom": "fomo-peur-rater-quelque",
+      "drapeau": "autre",
+      "largeur": 1655,
+      "hauteur": 2000,
+      "ratio": "0.83",
+      "ratio_valeur": 0.828,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 506645,
+      "transparence": false,
+      "sujet": {
+        "x": 15.3,
+        "y": 0,
+        "l": 79.6,
+        "h": 70.5,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        55,
+        36
+      ],
+      "cadrage_css": "55% 36%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.62
+        }
+      ],
+      "qualite": {
+        "nettete": 41.8,
+        "bruit": 1.23,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c6931b9b25362663",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "seance-hypnose-paris-20.jpg",
+      "nom": "seance-hypnose-paris-20",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 589108,
+      "transparence": false,
+      "sujet": {
+        "x": 47.1,
+        "y": 17.6,
+        "l": 32.4,
+        "h": 44.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        61,
+        39
+      ],
+      "cadrage_css": "61% 39%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 43.3,
+        "bruit": 0.96,
+        "compression": 1.12,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c0d2d29a125911f1",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "cabinet-hypnose-paris-20.jpg",
+      "nom": "cabinet-hypnose-paris-20",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1769,
+      "ratio": "1.13",
+      "ratio_valeur": 1.131,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 566853,
+      "transparence": false,
+      "sujet": {
+        "x": 29,
+        "y": 24.5,
+        "l": 56.8,
+        "h": 50.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        47
+      ],
+      "cadrage_css": "56% 47%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 55.9,
+        "bruit": 0.7,
+        "compression": 1.24,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "CHIROPRACTEURE · Chhé vue quin DC · Doctolil · Entrée à gauche · au 76 rue de la Mare · Porte marron · HYPNOTHERAPEUTE · Laurie Le Borgès · www.hypnose-paris-20",
+        "blocs": 9,
+        "surface": 1.6,
+        "details": [
+          {
+            "texte": "CHIROPRACTEURE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Chhé vue quin DC",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Doctolil",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Entrée à gauche",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "au 76 rue de la Mare",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Porte marron",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "HYPNOTHERAPEUTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Laurie Le Borgès",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "www.hypnose-paris-20.com",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "cf7697177713b85e",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "hypnose-paris-20-laurie.jpg",
+      "nom": "hypnose-paris-20-laurie",
+      "drapeau": "autre",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 293992,
+      "transparence": false,
+      "sujet": {
+        "x": 26.9,
+        "y": 22.3,
+        "l": 44.4,
+        "h": 38.9,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        49,
+        39
+      ],
+      "cadrage_css": "49% 39%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "gauche",
+          "score": 0.5,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 21.3,
+        "bruit": 0.7,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "bb6b9f9f99cbe7fe",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "arche-hypnose-certification-praticien.jpg",
+      "nom": "arche-hypnose-certification-praticien",
+      "drapeau": "portrait",
+      "largeur": 1930,
+      "hauteur": 1930,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 109647,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 16.2,
+        "l": 25,
+        "h": 64.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        46
+      ],
+      "cadrage_css": "41% 46%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "haut",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 51.5,
+        "bruit": 0.11,
+        "compression": 0.93,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "PRATICIEN · RECOMMANDÉ PAR · ARCHE · FORMATION · arche-hypnose.com · 01 53 16 32 75",
+        "blocs": 6,
+        "surface": 16.1,
+        "details": [
+          {
+            "texte": "PRATICIEN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RECOMMANDÉ PAR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ARCHE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FORMATION",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "arche-hypnose.com",
+            "niveau": "marque"
+          },
+          {
+            "texte": "01 53 16 32 75",
+            "niveau": "document"
+          }
+        ]
+      },
+      "empreinte": "1369d49a8edc710f",
+      "drapeaux": [
+        "portrait",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "besoins-psychologiques.jpg",
+      "nom": "besoins-psychologiques",
+      "drapeau": "autre",
+      "largeur": 724,
+      "hauteur": 483,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 155947,
+      "transparence": false,
+      "sujet": {
+        "x": 32.2,
+        "y": 0,
+        "l": 45.1,
+        "h": 72.1,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        55,
+        29
+      ],
+      "cadrage_css": "55% 29%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "haut",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "moyen",
+          "recouvre_sujet": 0.31
+        }
+      ],
+      "qualite": {
+        "nettete": 31.9,
+        "bruit": 0.85,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "724 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "e4c6c6e6e6e3e3e3",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "hypnose-paris-20.webp",
+      "nom": "hypnose-paris-20",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 53668,
+      "transparence": false,
+      "sujet": {
+        "x": 4.4,
+        "y": 1.5,
+        "l": 69.1,
+        "h": 82.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        46
+      ],
+      "cadrage_css": "43% 46%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "haut",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        }
+      ],
+      "qualite": {
+        "nettete": 67.8,
+        "bruit": 1.08,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "NE-SAINT-DENIS · PARIS · Bd Davout · Cimetière du · Père-Lachaise · Rue des Pyrénées · Rue de Bagnolet · CHARONNE · Bd D:",
+        "blocs": 9,
+        "surface": 24.2,
+        "details": [
+          {
+            "texte": "NE-SAINT-DENIS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PARIS",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Bd Davout",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Cimetière du",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Père-Lachaise",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue des Pyrénées",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Bagnolet",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CHARONNE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bd D:",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e5edd55559a90c62",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "hypnose-paris-20-2.webp",
+      "nom": "hypnose-paris-20-2",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 54084,
+      "transparence": false,
+      "sujet": {
+        "x": 10.3,
+        "y": 26.5,
+        "l": 44.1,
+        "h": 47.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        33,
+        47
+      ],
+      "cadrage_css": "33% 47%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        }
+      ],
+      "qualite": {
+        "nettete": 73.1,
+        "bruit": 1.11,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "ataclan · es Lumières · nue la neptonque · de Menilmontant · 11 E ARR. · de la Bastille · Av. Philippe Auguste · Bd Voltaire · Rito d..",
+        "blocs": 9,
+        "surface": 32.1,
+        "details": [
+          {
+            "texte": "ataclan",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "es Lumières",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "nue la neptonque",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de Menilmontant",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "11 E ARR.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de la Bastille",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. Philippe Auguste",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bd Voltaire",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rito d..",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "9412aa1819653258",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "hypnose-paris-20-3.webp",
+      "nom": "hypnose-paris-20-3",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 56052,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 30.9,
+        "l": 42.6,
+        "h": 48.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        54
+      ],
+      "cadrage_css": "50% 54%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "haut",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "bas",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 67.3,
+        "bruit": 1.21,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "10E ARR. · Strasbourg · Gen · Saint-Louis AP-HP · PORTE · SAINT-MARTIN · Melt",
+        "blocs": 7,
+        "surface": 10,
+        "details": [
+          {
+            "texte": "10E ARR.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Strasbourg",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Gen",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Saint-Louis AP-HP",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PORTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SAINT-MARTIN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Melt",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "59142935784ec5d1",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "hypnose-paris-20-4.webp",
+      "nom": "hypnose-paris-20-4",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 54184,
+      "transparence": false,
+      "sujet": {
+        "x": 23.5,
+        "y": 30.9,
+        "l": 47.1,
+        "h": 38.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        49
+      ],
+      "cadrage_css": "48% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "droite",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "gauche",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        }
+      ],
+      "qualite": {
+        "nettete": 73.7,
+        "bruit": 1.1,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "erator Hostel · TL. Simon Bolivar · Rue de Belleville · BELLEVILLE · Parc de · Belleville · La Bellevilloise · Belleville · D Rue Oberkampf",
+        "blocs": 9,
+        "surface": 26.5,
+        "details": [
+          {
+            "texte": "erator Hostel",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TL. Simon Bolivar",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Belleville",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BELLEVILLE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Parc de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Belleville",
+            "niveau": "marque"
+          },
+          {
+            "texte": "La Bellevilloise",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Belleville",
+            "niveau": "marque"
+          },
+          {
+            "texte": "D Rue Oberkampf",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "b9309b4d2c8d5d2a",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "hypnose-paris-20-5.webp",
+      "nom": "hypnose-paris-20-5",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 71956,
+      "transparence": false,
+      "sujet": {
+        "x": 14.7,
+        "y": 13.2,
+        "l": 60.3,
+        "h": 42.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        35
+      ],
+      "cadrage_css": "47% 35%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 68.4,
+        "bruit": 1.44,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Rue Beaubour · LE MARAIS · ENFANTS-ROUGES · IMI · Atelier d · Musée National · Picasso-Paris · Musée Carnavalet · - Histoire de Paris · IMI · Maison de Victor H",
+        "blocs": 17,
+        "surface": 26.8,
+        "details": [
+          {
+            "texte": "Rue Beaubour",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LE MARAIS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ENFANTS-ROUGES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "IMI",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Atelier d",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Musée National",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Picasso-Paris",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Musée Carnavalet",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "- Histoire de Paris",
+            "niveau": "marque"
+          },
+          {
+            "texte": "IMI",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Maison de Victor Hugo",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "espeare",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4a64ab4c0bf1b16b",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "hypnose-paris-20-6.webp",
+      "nom": "hypnose-paris-20-6",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 52086,
+      "transparence": false,
+      "sujet": {
+        "x": 20.6,
+        "y": 11.8,
+        "l": 36.8,
+        "h": 55.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        47
+      ],
+      "cadrage_css": "39% 47%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "gauche",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        }
+      ],
+      "qualite": {
+        "nettete": 69.3,
+        "bruit": 0.99,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Blvd Périphérique · ouzaïa · Av. JeaniLolive · Rue Jules Auffret · Rue Méhul- · Le Pré-Saint-Gervais · RUE",
+        "blocs": 7,
+        "surface": 16,
+        "details": [
+          {
+            "texte": "Blvd Périphérique",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ouzaïa",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. JeaniLolive",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Jules Auffret",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Méhul-",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Le Pré-Saint-Gervais",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RUE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "d1cbc3e24662362e",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "hypnose-paris-20-7.webp",
+      "nom": "hypnose-paris-20-7",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 55364,
+      "transparence": false,
+      "sujet": {
+        "x": 17.6,
+        "y": 22.1,
+        "l": 51.5,
+        "h": 60.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        47
+      ],
+      "cadrage_css": "42% 47%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "bas",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 63.7,
+        "bruit": 1.17,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "La Villette · CENTQUATRE-PARIS · Flandre · I Paname Dix Neuf · Av. Jean Jaurès · 19E ARR. · Parc des · Buttes-Chaumont · taris · Rue de M",
+        "blocs": 10,
+        "surface": 21.9,
+        "details": [
+          {
+            "texte": "La Villette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CENTQUATRE-PARIS",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Flandre",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "I Paname Dix Neuf",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. Jean Jaurès",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "19E ARR.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Parc des",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Buttes-Chaumont",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "taris",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de M",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "235ab92f5a2a8c8e",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "hypnose-paris-20-8.webp",
+      "nom": "hypnose-paris-20-8",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 54160,
+      "transparence": false,
+      "sujet": {
+        "x": 35.6,
+        "y": 1.8,
+        "l": 61.1,
+        "h": 72.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        62,
+        33
+      ],
+      "cadrage_css": "62% 33%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "bas",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "droite",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        }
+      ],
+      "qualite": {
+        "nettete": 68.9,
+        "bruit": 1.15,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Av. P · SEINE-SAINT-DENIS · PARIS · Cirque Électrique · Bd Mortier · Rue Haxo · Rue Pelleport · LES FOUGÈRES · SEIl",
+        "blocs": 9,
+        "surface": 22.6,
+        "details": [
+          {
+            "texte": "Av. P",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SEINE-SAINT-DENIS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PARIS",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Cirque Électrique",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bd Mortier",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Haxo",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Pelleport",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LES FOUGÈRES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SEIl",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1741495155b5b571",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "hypnose-paris-20-9.webp",
+      "nom": "hypnose-paris-20-9",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 52458,
+      "transparence": false,
+      "sujet": {
+        "x": 4.4,
+        "y": 1.5,
+        "l": 54.4,
+        "h": 69.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        30,
+        39
+      ],
+      "cadrage_css": "30% 39%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "gauche",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 68.6,
+        "bruit": 1.14,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "LA CHAPELLE · ue Doudeauville · Rue Marx Dormoy 3 · Bd de la Chapelle M · IMI · Av. d · Rue La Fayette",
+        "blocs": 7,
+        "surface": 16.3,
+        "details": [
+          {
+            "texte": "LA CHAPELLE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ue Doudeauville",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Marx Dormoy 3",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bd de la Chapelle M",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "IMI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. d",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue La Fayette",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "23ba32b636b82509",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "staticmapservice.png",
+      "nom": "staticmapservice",
+      "drapeau": "autre",
+      "largeur": 517,
+      "hauteur": 305,
+      "ratio": "1.7",
+      "ratio_valeur": 1.695,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 61598,
+      "transparence": false,
+      "sujet": {
+        "x": 8.8,
+        "y": 2.9,
+        "l": 44.1,
+        "h": 66.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        32,
+        38
+      ],
+      "cadrage_css": "32% 38%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "gauche",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        }
+      ],
+      "qualite": {
+        "nettete": 90.5,
+        "bruit": 1.42,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "517 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Generator Hostel · 7k Simon Bolivar · Bd de la Villette · Buttes-Chaumont · que Botzaris · Rue de Mouzala a · Cirque Electrique © · Rue Haxo · 1elt · Rue de Bel",
+        "blocs": 26,
+        "surface": 34.1,
+        "details": [
+          {
+            "texte": "Generator Hostel",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "7k Simon Bolivar",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bd de la Villette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Buttes-Chaumont",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "que Botzaris",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Mouzala a",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Cirque Electrique ©",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Rue Haxo",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "1elt",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Belleville",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BELLEVILLE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Parc de",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "91a0e0881286b2f2",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "cabinet-hypnose-paris-20-2.jpg",
+      "nom": "cabinet-hypnose-paris-20-2",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 618027,
+      "transparence": false,
+      "sujet": {
+        "x": 26.5,
+        "y": 39.7,
+        "l": 32.4,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        55
+      ],
+      "cadrage_css": "42% 55%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.47,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.4,
+          "ton": "moyen",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 47.3,
+        "bruit": 1.81,
+        "compression": 1.1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "9f1f1fbf38586bb3",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "plan-cabinet-paris-20.jpg",
+      "nom": "plan-cabinet-paris-20",
+      "drapeau": "lieu",
+      "largeur": 1222,
+      "hauteur": 1267,
+      "ratio": "0.96",
+      "ratio_valeur": 0.964,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 89682,
+      "transparence": false,
+      "sujet": {
+        "x": 12.9,
+        "y": 7.9,
+        "l": 38.9,
+        "h": 69.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        42
+      ],
+      "cadrage_css": "40% 42%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "gauche",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        }
+      ],
+      "qualite": {
+        "nettete": 99,
+        "bruit": 0.46,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Logement · Logement · Dégagement · commun · Cès · _patientèle · Salle d'attente · Cour · commune · Local tech. · (Elec + info) · Vestiaire · Coin · cuisine · Dé",
+        "blocs": 28,
+        "surface": 4.1,
+        "details": [
+          {
+            "texte": "Logement",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Logement",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Dégagement",
+            "niveau": "marque"
+          },
+          {
+            "texte": "commun",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Cès",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "_patientèle",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Salle d'attente",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Cour",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "commune",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Local tech.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "(Elec + info)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Vestiaire",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "263617334d643607",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "cb-scout5-hdpi.png",
+      "nom": "cb-scout5-hdpi",
+      "drapeau": "autre",
+      "largeur": 430,
+      "hauteur": 1670,
+      "ratio": "0.26",
+      "ratio_valeur": 0.257,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 104139,
+      "transparence": true,
+      "sujet": {
+        "x": 5.9,
+        "y": 4.4,
+        "l": 69.1,
+        "h": 63.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        34
+      ],
+      "cadrage_css": "37% 34%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 54.7,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d7555552d0d0d0d0",
+      "drapeaux": [
+        "autre",
+        "calme droite/bas"
+      ]
+    },
+    {
+      "fichier": "atelier-lacher-prise.jpg",
+      "nom": "atelier-lacher-prise",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 317546,
+      "transparence": false,
+      "sujet": {
+        "x": 9.9,
+        "y": 26.5,
+        "l": 63.3,
+        "h": 72.4,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        55,
+        46
+      ],
+      "cadrage_css": "55% 46%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 15.8,
+        "bruit": 0.6,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "59585bd973c2dad8",
+      "drapeaux": [
+        "lieu",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "atelier-gestion-stress.jpg",
+      "nom": "atelier-gestion-stress",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 450598,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 4.3,
+        "l": 85,
+        "h": 95.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        44
+      ],
+      "cadrage_css": "47% 44%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.85
+        }
+      ],
+      "qualite": {
+        "nettete": 73.3,
+        "bruit": 0.73,
+        "compression": 1.14,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Nou · your · Library · Develop 1 Map | Book / Slideshow | Print / Web",
+        "blocs": 4,
+        "surface": 1.8,
+        "details": [
+          {
+            "texte": "Nou",
+            "niveau": "marque"
+          },
+          {
+            "texte": "your",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Library",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Develop 1 Map | Book / Slideshow | Print / Web",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "84869010391918b4",
+      "drapeaux": [
+        "lieu",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "atelier-confiance-soi.jpg",
+      "nom": "atelier-confiance-soi",
+      "drapeau": "lieu",
+      "largeur": 724,
+      "hauteur": 483,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 141809,
+      "transparence": false,
+      "sujet": {
+        "x": 13.9,
+        "y": 0,
+        "l": 33.2,
+        "h": 53.3,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        31,
+        24
+      ],
+      "cadrage_css": "31% 24%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 29.4,
+        "bruit": 0.51,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "724 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "2d35313919193939",
+      "drapeaux": [
+        "lieu",
+        "visage",
+        "petite",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "atelier-jalousie.jpg",
+      "nom": "atelier-jalousie",
+      "drapeau": "lieu",
+      "largeur": 585,
+      "hauteur": 384,
+      "ratio": "3:2",
+      "ratio_valeur": 1.523,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 21142,
+      "transparence": false,
+      "sujet": {
+        "x": 21.1,
+        "y": 2.4,
+        "l": 74.2,
+        "h": 76.9,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        58,
+        43
+      ],
+      "cadrage_css": "58% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "gauche",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 22.5,
+        "bruit": 0.45,
+        "compression": 2.68,
+        "faible": true,
+        "raisons": [
+          "585 px de large",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "9c988989c9cc8c66",
+      "drapeaux": [
+        "lieu",
+        "2 visages",
+        "petite",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "atelier-gestion-emotions-hypnose.jpg",
+      "nom": "atelier-gestion-emotions-hypnose",
+      "drapeau": "lieu",
+      "largeur": 433,
+      "hauteur": 373,
+      "ratio": "1.16",
+      "ratio_valeur": 1.161,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 22161,
+      "transparence": false,
+      "sujet": {
+        "x": 0.8,
+        "y": 2.1,
+        "l": 52.4,
+        "h": 64.9,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        27,
+        37
+      ],
+      "cadrage_css": "27% 37%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.64
+        }
+      ],
+      "qualite": {
+        "nettete": 41.2,
+        "bruit": 0.77,
+        "compression": 1.72,
+        "faible": true,
+        "raisons": [
+          "433 px de large",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "d1f1716534b6d64a",
+      "drapeaux": [
+        "lieu",
+        "visage",
+        "petite",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "laurie-borges-hypnose-paris.jpg",
+      "nom": "laurie-borges-hypnose-paris",
+      "drapeau": "lieu",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 249895,
+      "transparence": false,
+      "sujet": {
+        "x": 38.9,
+        "y": 38.6,
+        "l": 34.7,
+        "h": 61.1,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        57,
+        55
+      ],
+      "cadrage_css": "57% 55%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 37.7,
+        "bruit": 0.56,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "CHANGER · Inistote et Finstein · DISPONSABILITÉ ABSOLUE FLAN",
+        "blocs": 3,
+        "surface": 0.3,
+        "details": [
+          {
+            "texte": "CHANGER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Inistote et Finstein",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DISPONSABILITÉ ABSOLUE FLAN",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1f1f5dc6ce4f1191",
+      "drapeaux": [
+        "lieu",
+        "visage",
+        "texte décoratif",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "hypnose-visio-laurie-borges.jpg",
+      "nom": "hypnose-visio-laurie-borges",
+      "drapeau": "portrait",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 287812,
+      "transparence": false,
+      "sujet": {
+        "x": 18.3,
+        "y": 42.2,
+        "l": 47,
+        "h": 56,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        50,
+        57
+      ],
+      "cadrage_css": "50% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 21.2,
+        "bruit": 0.4,
+        "compression": 1.03,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "89e2f44d671e1a07",
+      "drapeaux": [
+        "portrait",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "emdr-hypnose-paris-20.jpg",
+      "nom": "emdr-hypnose-paris-20",
+      "drapeau": "portrait",
+      "largeur": 1920,
+      "hauteur": 1280,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 177894,
+      "transparence": false,
+      "sujet": {
+        "x": 24.8,
+        "y": 3.2,
+        "l": 42.8,
+        "h": 96.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        47
+      ],
+      "cadrage_css": "51% 47%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "gauche",
+          "score": 0.08,
+          "ton": "sombre",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "bas",
+          "score": 0.05,
+          "ton": "sombre",
+          "recouvre_sujet": 0.43
+        }
+      ],
+      "qualite": {
+        "nettete": 32.8,
+        "bruit": 0.65,
+        "compression": 1.45,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "7a2625c2426b80d8",
+      "drapeaux": [
+        "portrait",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "personne-hypersensible.jpg",
+      "nom": "personne-hypersensible",
+      "drapeau": "portrait",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 320349,
+      "transparence": false,
+      "sujet": {
+        "x": 31,
+        "y": 11.5,
+        "l": 68.3,
+        "h": 88.5,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        49,
+        36
+      ],
+      "cadrage_css": "49% 36%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "haut",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.87
+        }
+      ],
+      "qualite": {
+        "nettete": 20.2,
+        "bruit": 0.68,
+        "compression": 1.25,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d4d4c4dc9c9e9899",
+      "drapeaux": [
+        "portrait",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "pensees-automatiques-comment-comprendre.jpg",
+      "nom": "pensees-automatiques-comment-comprendre",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 320040,
+      "transparence": false,
+      "sujet": {
+        "x": 41.7,
+        "y": 0,
+        "l": 41.6,
+        "h": 66.7,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        62,
+        34
+      ],
+      "cadrage_css": "62% 34%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 21.9,
+        "bruit": 0.72,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c6a6e2e0c99d9989",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "disputes-vacances-quand-relations.jpg",
+      "nom": "disputes-vacances-quand-relations",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 324690,
+      "transparence": false,
+      "sujet": {
+        "x": 19.7,
+        "y": 27,
+        "l": 70.6,
+        "h": 72.8,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        47,
+        51
+      ],
+      "cadrage_css": "47% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "droite",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.7
+        }
+      ],
+      "qualite": {
+        "nettete": 18.7,
+        "bruit": 0.45,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "dc50f1b2b3c161a1",
+      "drapeaux": [
+        "autre",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "comparaison-excessive-forme-pression.jpg",
+      "nom": "comparaison-excessive-forme-pression",
+      "drapeau": "autre",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 459877,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        30,
+        57
+      ],
+      "cadrage_css": "30% 57%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 21.6,
+        "bruit": 1.03,
+        "compression": 0.9,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "07c3e3e7a3e3cb19",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "insecurite-hypnose-paris-20.jpg",
+      "nom": "insecurite-hypnose-paris-20",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 286857,
+      "transparence": false,
+      "sujet": {
+        "x": 27.8,
+        "y": 7.1,
+        "l": 47.5,
+        "h": 76.4,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        52,
+        48
+      ],
+      "cadrage_css": "52% 48%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.25
+        }
+      ],
+      "qualite": {
+        "nettete": 20.2,
+        "bruit": 0.61,
+        "compression": 1.27,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0e9292be9c8c9a9e",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "addiction-sport-bigorexie-comment.jpg",
+      "nom": "addiction-sport-bigorexie-comment",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 178235,
+      "transparence": false,
+      "sujet": {
+        "x": 38.9,
+        "y": 16.8,
+        "l": 42,
+        "h": 67.2,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        60,
+        53
+      ],
+      "cadrage_css": "60% 53%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "haut",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "bas",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "droite",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 10.5,
+        "bruit": 0.36,
+        "compression": 1.52,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "9c983c2a2b091930",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "compression visible",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "poids-attentes-psychologiques.jpg",
+      "nom": "poids-attentes-psychologiques",
+      "drapeau": "oeuvre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 249414,
+      "transparence": false,
+      "sujet": {
+        "x": 42.1,
+        "y": 11.3,
+        "l": 35.2,
+        "h": 56.2,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        60,
+        41
+      ],
+      "cadrage_css": "60% 41%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.67,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.55,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.42,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        }
+      ],
+      "qualite": {
+        "nettete": 23.4,
+        "bruit": 0.69,
+        "compression": 1.2,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "9fbf2f8b8d1f8387",
+      "drapeaux": [
+        "oeuvre",
+        "visage",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "performance-tout-prix-piege.jpg",
+      "nom": "performance-tout-prix-piege",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 409282,
+      "transparence": false,
+      "sujet": {
+        "x": 8.4,
+        "y": 12.2,
+        "l": 82,
+        "h": 67.2,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        48,
+        35
+      ],
+      "cadrage_css": "48% 35%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.5,
+          "ton": "moyen",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "droite",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.53
+        }
+      ],
+      "qualite": {
+        "nettete": 26.5,
+        "bruit": 0.99,
+        "compression": 1.26,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "9a22d2832ba290d8",
+      "drapeaux": [
+        "produit",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "biais-cognitifs-comprendre-mieux.jpg",
+      "nom": "biais-cognitifs-comprendre-mieux",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 170447,
+      "transparence": false,
+      "sujet": {
+        "x": 46.9,
+        "y": 2.3,
+        "l": 34.3,
+        "h": 54.8,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        64,
+        31
+      ],
+      "cadrage_css": "64% 31%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.86,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.72,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.62,
+          "ton": "moyen",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 8.7,
+        "bruit": 0.39,
+        "compression": 1.54,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f8e6e2e5fcfcfcfc",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "compression visible",
+        "calme gauche/bas"
+      ]
+    },
+    {
+      "fichier": "stade-developpement-hypnose-paris.jpg",
+      "nom": "stade-developpement-hypnose-paris",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 313969,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        53,
+        41
+      ],
+      "cadrage_css": "53% 41%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 22.4,
+        "bruit": 0.41,
+        "compression": 1.42,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "50d8d898b3b44c9c",
+      "drapeaux": [
+        "produit",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "perfectionnisme-comment-surmonter.jpg",
+      "nom": "perfectionnisme-comment-surmonter",
+      "drapeau": "lieu",
+      "largeur": 1421,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.711,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 213610,
+      "transparence": false,
+      "sujet": {
+        "x": 11,
+        "y": 24,
+        "l": 72.8,
+        "h": 55.2,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        47,
+        53
+      ],
+      "cadrage_css": "47% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "gauche",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "bas",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 17.5,
+        "bruit": 0.61,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f0cc8686c3c7d89c",
+      "drapeaux": [
+        "lieu",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "violences-sexuelles-sexistes-hypnose.jpg",
+      "nom": "violences-sexuelles-sexistes-hypnose",
+      "drapeau": "autre",
+      "largeur": 1487,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.744,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 494227,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 4.2,
+        "l": 87.5,
+        "h": 95.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        46
+      ],
+      "cadrage_css": "53% 46%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.77
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        }
+      ],
+      "qualite": {
+        "nettete": 43.6,
+        "bruit": 1.3,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "9e3733293f3e2c6f",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "bonnes-resolutions-nouvelle-annee.jpg",
+      "nom": "bonnes-resolutions-nouvelle-annee",
+      "drapeau": "oeuvre",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 175555,
+      "transparence": false,
+      "sujet": {
+        "x": 14.7,
+        "y": 17.4,
+        "l": 64.7,
+        "h": 56.8,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        47,
+        42
+      ],
+      "cadrage_css": "47% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.82,
+          "ton": "sombre",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "droite",
+          "score": 0.74,
+          "ton": "sombre",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "haut",
+          "score": 0.73,
+          "ton": "sombre",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "gauche",
+          "score": 0.69,
+          "ton": "sombre",
+          "recouvre_sujet": 0.36
+        }
+      ],
+      "qualite": {
+        "nettete": 8.2,
+        "bruit": 0.42,
+        "compression": 0.94,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "70c6f3f2f03086d6",
+      "drapeaux": [
+        "oeuvre",
+        "visage",
+        "calme bas/droite/haut/gauche"
+      ]
+    },
+    {
+      "fichier": "etapes-changement-hypnose-paris.jpg",
+      "nom": "etapes-changement-hypnose-paris",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1334,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 153165,
+      "transparence": false,
+      "sujet": {
+        "x": 15,
+        "y": 0,
+        "l": 38.9,
+        "h": 62.3,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        34,
+        31
+      ],
+      "cadrage_css": "34% 31%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.93,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "gauche",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 18.4,
+        "bruit": 0.41,
+        "compression": 1.2,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "969a1a9c1c2c0c04",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme droite/bas"
+      ]
+    },
+    {
+      "fichier": "acrophobie-hypnose-paris-20.jpg",
+      "nom": "acrophobie-hypnose-paris-20",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 654831,
+      "transparence": false,
+      "sujet": {
+        "x": 36.9,
+        "y": 35.3,
+        "l": 30,
+        "h": 46.3,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        49
+      ],
+      "cadrage_css": "52% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        }
+      ],
+      "qualite": {
+        "nettete": 72.1,
+        "bruit": 1.34,
+        "compression": 1.16,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f0e0e8ecec78e04c",
+      "drapeaux": [
+        "autre",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "nostalgie-comment-y-faire.jpg",
+      "nom": "nostalgie-comment-y-faire",
+      "drapeau": "autre",
+      "largeur": 1705,
+      "hauteur": 2000,
+      "ratio": "0.85",
+      "ratio_valeur": 0.853,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 411500,
+      "transparence": false,
+      "sujet": {
+        "x": 24.1,
+        "y": 3.7,
+        "l": 56.5,
+        "h": 51.5,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        52,
+        31
+      ],
+      "cadrage_css": "52% 31%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "gauche",
+          "score": 0.34,
+          "ton": "moyen",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.51
+        }
+      ],
+      "qualite": {
+        "nettete": 15,
+        "bruit": 0.62,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0c36b2f4e4c8d0f4",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "difficultes-relationnelles-s-ouvrir.jpg",
+      "nom": "difficultes-relationnelles-s-ouvrir",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1127,
+      "ratio": "16:9",
+      "ratio_valeur": 1.775,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 424157,
+      "transparence": false,
+      "sujet": {
+        "x": 9.1,
+        "y": 16.7,
+        "l": 90.4,
+        "h": 74.7,
+        "source": "corps"
+      },
+      "visages": 6,
+      "cadrage": [
+        53,
+        37
+      ],
+      "cadrage_css": "53% 37%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "gauche",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.74
+        }
+      ],
+      "qualite": {
+        "nettete": 40.7,
+        "bruit": 1.06,
+        "compression": 1.19,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "90623232386ae8e0",
+      "drapeaux": [
+        "autre",
+        "6 visages"
+      ]
+    },
+    {
+      "fichier": "comment-gerer-emotions-hypnose.jpg",
+      "nom": "comment-gerer-emotions-hypnose",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1196,
+      "ratio": "1.67",
+      "ratio_valeur": 1.672,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 423554,
+      "transparence": false,
+      "sujet": {
+        "x": 13.5,
+        "y": 0,
+        "l": 44.7,
+        "h": 79.9,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        36,
+        34
+      ],
+      "cadrage_css": "36% 34%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.61,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0.53
+        }
+      ],
+      "qualite": {
+        "nettete": 30.8,
+        "bruit": 1.05,
+        "compression": 1.2,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "386c6c68286c6c66",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "reactions-face-injustice-comprendre.jpg",
+      "nom": "reactions-face-injustice-comprendre",
+      "drapeau": "autre",
+      "largeur": 1734,
+      "hauteur": 2000,
+      "ratio": "0.87",
+      "ratio_valeur": 0.867,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 399491,
+      "transparence": false,
+      "sujet": {
+        "x": 13.2,
+        "y": 15.1,
+        "l": 65.1,
+        "h": 60.4,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        46,
+        47
+      ],
+      "cadrage_css": "46% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "sombre",
+          "recouvre_sujet": 0.4
+        }
+      ],
+      "qualite": {
+        "nettete": 16.9,
+        "bruit": 0.57,
+        "compression": 0.92,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "6c7c7c7c7cb6b6cb",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "tomber-malade-pendant-vacances.jpg",
+      "nom": "tomber-malade-pendant-vacances",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 187976,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 27.9,
+        "l": 47.1,
+        "h": 67,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        22,
+        64
+      ],
+      "cadrage_css": "22% 64%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.81,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.7,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "moyen",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "gauche",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        }
+      ],
+      "qualite": {
+        "nettete": 8.8,
+        "bruit": 0.32,
+        "compression": 1.64,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f37373d3d9c37a70",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "compression visible",
+        "calme droite/haut"
+      ]
+    },
+    {
+      "fichier": "anxiete-comment-hypnose-peut.png",
+      "nom": "anxiete-comment-hypnose-peut",
+      "drapeau": "autre",
+      "largeur": 1503,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.752,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 685373,
+      "transparence": true,
+      "sujet": {
+        "x": 13.3,
+        "y": 31,
+        "l": 58.4,
+        "h": 50.5,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        47,
+        47
+      ],
+      "cadrage_css": "47% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "droite",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "gauche",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 23.8,
+        "bruit": 0.57,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "08164c8e96262e00",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "efficacite-emdr.jpg",
+      "nom": "efficacite-emdr",
+      "drapeau": "portrait",
+      "largeur": 2000,
+      "hauteur": 1334,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 398920,
+      "transparence": false,
+      "sujet": {
+        "x": 15.7,
+        "y": 0,
+        "l": 71.3,
+        "h": 100,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        51,
+        46
+      ],
+      "cadrage_css": "51% 46%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0.61
+        },
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.71
+        }
+      ],
+      "qualite": {
+        "nettete": 45.2,
+        "bruit": 1.22,
+        "compression": 1.17,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "2b3333b39313a3f2",
+      "drapeaux": [
+        "portrait",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "controle-excesif-hypnose-paris.png",
+      "nom": "controle-excesif-hypnose-paris",
+      "drapeau": "autre",
+      "largeur": 996,
+      "hauteur": 660,
+      "ratio": "3:2",
+      "ratio_valeur": 1.509,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 927528,
+      "transparence": true,
+      "sujet": {
+        "x": 18.4,
+        "y": 3.7,
+        "l": 54.7,
+        "h": 87.2,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        49,
+        34
+      ],
+      "cadrage_css": "49% 34%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "haut",
+          "score": 0.07,
+          "ton": "sombre",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "bas",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "gauche",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.47
+        }
+      ],
+      "qualite": {
+        "nettete": 23.9,
+        "bruit": 0.65,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "996 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "8a2a092c25dbd311",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "blessure-humiliation-comprendre-origines.png",
+      "nom": "blessure-humiliation-comprendre-origines",
+      "drapeau": "autre",
+      "largeur": 960,
+      "hauteur": 576,
+      "ratio": "1.67",
+      "ratio_valeur": 1.667,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 886377,
+      "transparence": true,
+      "sujet": {
+        "x": 38.9,
+        "y": 16.8,
+        "l": 57.5,
+        "h": 83.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        62,
+        51
+      ],
+      "cadrage_css": "62% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "bas",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.76
+        }
+      ],
+      "qualite": {
+        "nettete": 42.4,
+        "bruit": 2.62,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "960 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "4a4347464c861929",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "role-entourage-face-personne.png",
+      "nom": "role-entourage-face-personne",
+      "drapeau": "autre",
+      "largeur": 657,
+      "hauteur": 587,
+      "ratio": "1.12",
+      "ratio_valeur": 1.119,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 466126,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 34,
+        "l": 99.2,
+        "h": 66,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        56
+      ],
+      "cadrage_css": "53% 56%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.9,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.99
+        }
+      ],
+      "qualite": {
+        "nettete": 56.7,
+        "bruit": 0.95,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "657 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "00442bd8c3abc9ca",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "blessure-rejet-comprendre-avancer.jpg",
+      "nom": "blessure-rejet-comprendre-avancer",
+      "drapeau": "autre",
+      "largeur": 724,
+      "hauteur": 483,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 160497,
+      "transparence": false,
+      "sujet": {
+        "x": 51.2,
+        "y": 11.5,
+        "l": 31.5,
+        "h": 50.5,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        67,
+        38
+      ],
+      "cadrage_css": "67% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "gauche",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 19,
+        "bruit": 0.54,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "724 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "d07260604e4c2403",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "efficacite-hypnose-paris-20.jpg",
+      "nom": "efficacite-hypnose-paris-20",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 397146,
+      "transparence": false,
+      "sujet": {
+        "x": 26.5,
+        "y": 30.9,
+        "l": 19.1,
+        "h": 25,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        36,
+        43
+      ],
+      "cadrage_css": "36% 43%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 18.8,
+        "bruit": 0.77,
+        "compression": 1.27,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e3c7cde725a6a6c6",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "interview-video-hypnose-ericksonienne.png",
+      "nom": "interview-video-hypnose-ericksonienne",
+      "drapeau": "autre",
+      "largeur": 694,
+      "hauteur": 648,
+      "ratio": "1.07",
+      "ratio_valeur": 1.071,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 356581,
+      "transparence": false,
+      "sujet": {
+        "x": 2.3,
+        "y": 4.7,
+        "l": 80.3,
+        "h": 91.9,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        42,
+        54
+      ],
+      "cadrage_css": "42% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "gauche",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.87
+        },
+        {
+          "cote": "droite",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.72
+        }
+      ],
+      "qualite": {
+        "nettete": 36.9,
+        "bruit": 0.29,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "694 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "vues · Parcourir IGTV > · 14:28",
+        "blocs": 3,
+        "surface": 2.1,
+        "details": [
+          {
+            "texte": "vues",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Parcourir IGTV >",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "14:28",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "228a2e66e6e62e32",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "claustrophobie-acrophobie-achats.jpg",
+      "nom": "claustrophobie-acrophobie-achats",
+      "drapeau": "produit",
+      "largeur": 772,
+      "hauteur": 416,
+      "ratio": "1.86",
+      "ratio_valeur": 1.856,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 28157,
+      "transparence": false,
+      "sujet": {
+        "x": 62.4,
+        "y": 41.1,
+        "l": 18.5,
+        "h": 57.1,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        72,
+        58
+      ],
+      "cadrage_css": "72% 58%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.93,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 23,
+        "bruit": 0.46,
+        "compression": 1.28,
+        "faible": true,
+        "raisons": [
+          "772 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f0c0c46a2bd3c3ca",
+      "drapeaux": [
+        "produit",
+        "petite",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "inconscient-praticien-hypnose-paris.png",
+      "nom": "inconscient-praticien-hypnose-paris",
+      "drapeau": "portrait",
+      "largeur": 427,
+      "hauteur": 276,
+      "ratio": "1.55",
+      "ratio_valeur": 1.547,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 43024,
+      "transparence": false,
+      "sujet": {
+        "x": 21.4,
+        "y": 43.1,
+        "l": 63.6,
+        "h": 56.9,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        48,
+        62
+      ],
+      "cadrage_css": "48% 62%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.96,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "bas",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.64
+        }
+      ],
+      "qualite": {
+        "nettete": 71.9,
+        "bruit": 1.39,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "427 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "008010292e06c6e2",
+      "drapeaux": [
+        "portrait",
+        "visage",
+        "petite",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "arreter-se-ronger-ongles.jpg",
+      "nom": "arreter-se-ronger-ongles",
+      "drapeau": "produit",
+      "largeur": 1498,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.749,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 495750,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 3.4,
+        "l": 100,
+        "h": 86.7,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        43,
+        50
+      ],
+      "cadrage_css": "43% 50%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.87
+        },
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.9
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.87
+        }
+      ],
+      "qualite": {
+        "nettete": 17.9,
+        "bruit": 1.02,
+        "compression": 0.9,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "ce0f232921063629",
+      "drapeaux": [
+        "produit",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "debloquer-peur-abandon-hypnose.jpg",
+      "nom": "debloquer-peur-abandon-hypnose",
+      "drapeau": "lieu",
+      "largeur": 1818,
+      "hauteur": 2000,
+      "ratio": "0.91",
+      "ratio_valeur": 0.909,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 783856,
+      "transparence": false,
+      "sujet": {
+        "x": 33.4,
+        "y": 17.7,
+        "l": 55.4,
+        "h": 82.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        50
+      ],
+      "cadrage_css": "58% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0.55
+        }
+      ],
+      "qualite": {
+        "nettete": 32.2,
+        "bruit": 1.48,
+        "compression": 0.94,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "96978787c3c3e3e6",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "eliminez-phobies-grace-hypnose.jpg",
+      "nom": "eliminez-phobies-grace-hypnose",
+      "drapeau": "autre",
+      "largeur": 785,
+      "hauteur": 543,
+      "ratio": "1.45",
+      "ratio_valeur": 1.446,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 42994,
+      "transparence": false,
+      "sujet": {
+        "x": 14.1,
+        "y": 0,
+        "l": 67.8,
+        "h": 100,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        48,
+        47
+      ],
+      "cadrage_css": "48% 47%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.68
+        }
+      ],
+      "qualite": {
+        "nettete": 34.8,
+        "bruit": 0.71,
+        "compression": 1.35,
+        "faible": true,
+        "raisons": [
+          "785 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "cc9496b6b2b2b633",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "perdre-poids-hypnose.png",
+      "nom": "perdre-poids-hypnose",
+      "drapeau": "autre",
+      "largeur": 864,
+      "hauteur": 492,
+      "ratio": "16:9",
+      "ratio_valeur": 1.756,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 449819,
+      "transparence": true,
+      "sujet": {
+        "x": 27.9,
+        "y": 1.5,
+        "l": 51.5,
+        "h": 54.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        29
+      ],
+      "cadrage_css": "53% 29%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "haut",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.49
+        }
+      ],
+      "qualite": {
+        "nettete": 35.3,
+        "bruit": 0.97,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "864 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "3379393939392323",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "dependance-affective-comment-hypnose.jpg",
+      "nom": "dependance-affective-comment-hypnose",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 162833,
+      "transparence": false,
+      "sujet": {
+        "x": 15.3,
+        "y": 4.5,
+        "l": 59.5,
+        "h": 90,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        49
+      ],
+      "cadrage_css": "44% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.64,
+          "ton": "sombre",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "droite",
+          "score": 0.57,
+          "ton": "sombre",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "gauche",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "sombre",
+          "recouvre_sujet": 0.5
+        }
+      ],
+      "qualite": {
+        "nettete": 8.7,
+        "bruit": 0.43,
+        "compression": 1.3,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "cc9490b6623232ee",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "hypnose-face-stress-examens.jpg",
+      "nom": "hypnose-face-stress-examens",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1238,
+      "ratio": "16:10",
+      "ratio_valeur": 1.616,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 388338,
+      "transparence": false,
+      "sujet": {
+        "x": 11.1,
+        "y": 22.8,
+        "l": 37.8,
+        "h": 77.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        35,
+        49
+      ],
+      "cadrage_css": "35% 49%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.53,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 26.7,
+        "bruit": 0.91,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "YES · 25.11 · 2.12 · KITCH · MINIMALISM · /ITALIAN DESIG · SPAST · EINSPIRATIONAN · DESIGN ONCERTI · - HOOD BOARD · HES CLAI · EED · CENTRALE · SLOPE · L REMOTI",
+        "blocs": 22,
+        "surface": 9.9,
+        "details": [
+          {
+            "texte": "YES",
+            "niveau": "marque"
+          },
+          {
+            "texte": "25.11",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "2.12",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "KITCH",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MINIMALISM",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "/ITALIAN DESIG",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SPAST",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "EINSPIRATIONAN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DESIGN ONCERTI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "- HOOD BOARD",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "HES CLAI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "EED",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "d5f474585874747e",
+      "drapeaux": [
+        "autre",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "se-remettre-abus-sexuel.jpg",
+      "nom": "se-remettre-abus-sexuel",
+      "drapeau": "produit",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 287084,
+      "transparence": false,
+      "sujet": {
+        "x": 14.9,
+        "y": 26.8,
+        "l": 73.9,
+        "h": 73,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        50
+      ],
+      "cadrage_css": "48% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "droite",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "gauche",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "bas",
+          "score": 0.04,
+          "ton": "sombre",
+          "recouvre_sujet": 0.73
+        }
+      ],
+      "qualite": {
+        "nettete": 22.8,
+        "bruit": 0.77,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c06886075f0b1290",
+      "drapeaux": [
+        "produit",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "bruxisme-grincement-serrement-dents.jpg",
+      "nom": "bruxisme-grincement-serrement-dents",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 296455,
+      "transparence": false,
+      "sujet": {
+        "x": 11.8,
+        "y": 0,
+        "l": 55,
+        "h": 88.1,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        39,
+        40
+      ],
+      "cadrage_css": "39% 40%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "gauche",
+          "score": 0.02,
+          "ton": "sombre",
+          "recouvre_sujet": 0.62
+        }
+      ],
+      "qualite": {
+        "nettete": 20.3,
+        "bruit": 0.59,
+        "compression": 1.21,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "b7b424676fe784d4",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "stress-permis-conduire-hypnose.jpg",
+      "nom": "stress-permis-conduire-hypnose",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 301745,
+      "transparence": false,
+      "sujet": {
+        "x": 13.7,
+        "y": 9.8,
+        "l": 83,
+        "h": 90.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        47
+      ],
+      "cadrage_css": "51% 47%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "haut",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.83
+        }
+      ],
+      "qualite": {
+        "nettete": 21,
+        "bruit": 0.48,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d9db9998b0b87a31",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "crise-angoisse-s-sortir.jpg",
+      "nom": "crise-angoisse-s-sortir",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1906,
+      "ratio": "1.05",
+      "ratio_valeur": 1.049,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 307568,
+      "transparence": false,
+      "sujet": {
+        "x": 21.5,
+        "y": 21.5,
+        "l": 45.8,
+        "h": 51.2,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        44,
+        49
+      ],
+      "cadrage_css": "44% 49%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.66,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "bas",
+          "score": 0.63,
+          "ton": "sombre",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "haut",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "gauche",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0.24
+        }
+      ],
+      "qualite": {
+        "nettete": 7.6,
+        "bruit": 0.52,
+        "compression": 1.44,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "b3b34317332b3164",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "accepter-depart-enfant-hypnose.jpg",
+      "nom": "accepter-depart-enfant-hypnose",
+      "drapeau": "autre",
+      "largeur": 1280,
+      "hauteur": 1920,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 676870,
+      "transparence": false,
+      "sujet": {
+        "x": 12.9,
+        "y": 7.7,
+        "l": 72.6,
+        "h": 70.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        44
+      ],
+      "cadrage_css": "51% 44%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "haut",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.45
+        }
+      ],
+      "qualite": {
+        "nettete": 64.2,
+        "bruit": 1.75,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e8077769636168f4",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "peur-manque-apport-hypnose.jpg",
+      "nom": "peur-manque-apport-hypnose",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1072,
+      "ratio": "16:9",
+      "ratio_valeur": 1.791,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 66514,
+      "transparence": false,
+      "sujet": {
+        "x": 44.8,
+        "y": 14.6,
+        "l": 9.7,
+        "h": 64.9,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        34
+      ],
+      "cadrage_css": "50% 34%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.98,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.96,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.92,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "haut",
+          "score": 0.56,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        }
+      ],
+      "qualite": {
+        "nettete": 16.7,
+        "bruit": 0.28,
+        "compression": 1.08,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "b2b2b2b2b2323230",
+      "drapeaux": [
+        "autre",
+        "calme droite/gauche/bas"
+      ]
+    },
+    {
+      "fichier": "exercices-gerer-emotions-hypnose.jpg",
+      "nom": "exercices-gerer-emotions-hypnose",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1263,
+      "ratio": "16:10",
+      "ratio_valeur": 1.584,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 167451,
+      "transparence": false,
+      "sujet": {
+        "x": 30.6,
+        "y": 6.9,
+        "l": 36.3,
+        "h": 61.3,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        49,
+        40
+      ],
+      "cadrage_css": "49% 40%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "haut",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.53,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        }
+      ],
+      "qualite": {
+        "nettete": 8.4,
+        "bruit": 0.34,
+        "compression": 1.48,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "fecadc9e9eb73aba",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "compression visible",
+        "calme droite/haut"
+      ]
+    },
+    {
+      "fichier": "comprendre-mecanismes-stress-angoisse.jpg",
+      "nom": "comprendre-mecanismes-stress-angoisse",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1983,
+      "ratio": "1:1",
+      "ratio_valeur": 1.009,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 487263,
+      "transparence": false,
+      "sujet": {
+        "x": 33.4,
+        "y": 0.4,
+        "l": 49.1,
+        "h": 52.9,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        58,
+        29
+      ],
+      "cadrage_css": "58% 29%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.49
+        }
+      ],
+      "qualite": {
+        "nettete": 21.2,
+        "bruit": 0.66,
+        "compression": 1.32,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e6cb0321814564a0",
+      "drapeaux": [
+        "produit",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "troubles-sommeil-insomnies-cauchemars.jpg",
+      "nom": "troubles-sommeil-insomnies-cauchemars",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1280,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 137318,
+      "transparence": false,
+      "sujet": {
+        "x": 25.7,
+        "y": 20.3,
+        "l": 29.3,
+        "h": 58,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        40,
+        45
+      ],
+      "cadrage_css": "40% 45%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "haut",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 11.5,
+        "bruit": 0.42,
+        "compression": 1.34,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e39b9f9f8fb3ceba",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme droite/bas"
+      ]
+    },
+    {
+      "fichier": "comment-choisir-praticien-hypnose.jpg",
+      "nom": "comment-choisir-praticien-hypnose",
+      "drapeau": "portrait",
+      "largeur": 1920,
+      "hauteur": 1177,
+      "ratio": "16:10",
+      "ratio_valeur": 1.631,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 294989,
+      "transparence": false,
+      "sujet": {
+        "x": 42.6,
+        "y": 25,
+        "l": 17.6,
+        "h": 27.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        39
+      ],
+      "cadrage_css": "52% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.89,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.65,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.61,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.61,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        }
+      ],
+      "qualite": {
+        "nettete": 22.8,
+        "bruit": 0.81,
+        "compression": 1.24,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f8f8f8f8c1693000",
+      "drapeaux": [
+        "portrait",
+        "calme bas/gauche"
+      ]
+    },
+    {
+      "fichier": "douleur-hypnose-paris-20.png",
+      "nom": "douleur-hypnose-paris-20",
+      "drapeau": "portrait",
+      "largeur": 426,
+      "hauteur": 297,
+      "ratio": "1.43",
+      "ratio_valeur": 1.434,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 41730,
+      "transparence": false,
+      "sujet": {
+        "x": 28.2,
+        "y": 6.8,
+        "l": 55.1,
+        "h": 92.7,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        67,
+        43
+      ],
+      "cadrage_css": "67% 43%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "gauche",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "droite",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 33.7,
+        "bruit": 1.18,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "426 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f2f3e2c64e4ac2c3",
+      "drapeaux": [
+        "portrait",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "hypnose-paris-20-laurie-2.jpg",
+      "nom": "hypnose-paris-20-laurie-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 216255,
+      "transparence": false,
+      "sujet": {
+        "x": 24.7,
+        "y": 4.7,
+        "l": 60.4,
+        "h": 84.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        46
+      ],
+      "cadrage_css": "55% 46%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.44,
+          "ton": "moyen",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "droite",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        }
+      ],
+      "qualite": {
+        "nettete": 6.7,
+        "bruit": 0.52,
+        "compression": 1.65,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "c6c6c72f2727eecd",
+      "drapeaux": [
+        "autre",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "hypnose-paris-20-laurie-3.jpg",
+      "nom": "hypnose-paris-20-laurie-3",
+      "drapeau": "autre",
+      "largeur": 1600,
+      "hauteur": 2000,
+      "ratio": "4:5",
+      "ratio_valeur": 0.8,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 315118,
+      "transparence": false,
+      "sujet": {
+        "x": 6.1,
+        "y": 36.4,
+        "l": 59.7,
+        "h": 63.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        57
+      ],
+      "cadrage_css": "43% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.58,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "bas",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "gauche",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 18.1,
+        "bruit": 0.71,
+        "compression": 1.28,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c6e4e0d1dcc06363",
+      "drapeaux": [
+        "autre",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "visuel-cabinet-hypnose-paris.jpg",
+      "nom": "visuel-cabinet-hypnose-paris",
+      "drapeau": "lieu",
+      "largeur": 1080,
+      "hauteur": 1920,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 239675,
+      "transparence": false,
+      "sujet": {
+        "x": 38.2,
+        "y": 26.5,
+        "l": 36.8,
+        "h": 26.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        40
+      ],
+      "cadrage_css": "56% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.53,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 34.3,
+        "bruit": 0.48,
+        "compression": 1.02,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "026a6b63636363e3",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "etapes-changement-hypnose-paris-2.png",
+      "nom": "etapes-changement-hypnose-paris-2",
+      "drapeau": "autre",
+      "largeur": 466,
+      "hauteur": 466,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 66834,
+      "transparence": true,
+      "sujet": {
+        "x": 27.9,
+        "y": 22.1,
+        "l": 38.2,
+        "h": 27.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        35
+      ],
+      "cadrage_css": "47% 35%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "gauche",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 73.3,
+        "bruit": 0.24,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "466 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Sortie permanente · Maintenance · Action · Détermination · Sortie temporaire · Entrée · Chute · ou rechute · Précontemplation · Contemplation",
+        "blocs": 10,
+        "surface": 7.6,
+        "details": [
+          {
+            "texte": "Sortie permanente",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Maintenance",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Action",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Détermination",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Sortie temporaire",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Entrée",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Chute",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ou rechute",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Précontemplation",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Contemplation",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "292c3523b5327959",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "bonnes-resolutions-hypnose-paris.jpg",
+      "nom": "bonnes-resolutions-hypnose-paris",
+      "drapeau": "autre",
+      "largeur": 1646,
+      "hauteur": 2000,
+      "ratio": "0.82",
+      "ratio_valeur": 0.823,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 242668,
+      "transparence": false,
+      "sujet": {
+        "x": 14.3,
+        "y": 9.1,
+        "l": 65.1,
+        "h": 57.3,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        47,
+        40
+      ],
+      "cadrage_css": "47% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.85,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.74,
+          "ton": "sombre",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "gauche",
+          "score": 0.69,
+          "ton": "sombre",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "haut",
+          "score": 0.64,
+          "ton": "sombre",
+          "recouvre_sujet": 0.48
+        }
+      ],
+      "qualite": {
+        "nettete": 8.2,
+        "bruit": 0.55,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f1d2f3f2f0b00396",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme bas/droite/gauche"
+      ]
+    },
+    {
+      "fichier": "obligations-familiales-hypnose-paris.png",
+      "nom": "obligations-familiales-hypnose-paris",
+      "drapeau": "autre",
+      "largeur": 428,
+      "hauteur": 277,
+      "ratio": "1.55",
+      "ratio_valeur": 1.545,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 80819,
+      "transparence": false,
+      "sujet": {
+        "x": 7,
+        "y": 16.4,
+        "l": 89.7,
+        "h": 83.3,
+        "source": "corps"
+      },
+      "visages": 4,
+      "cadrage": [
+        55,
+        41
+      ],
+      "cadrage_css": "55% 41%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "gauche",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "droite",
+          "score": 0.01,
+          "ton": "sombre",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.89
+        }
+      ],
+      "qualite": {
+        "nettete": 54.3,
+        "bruit": 2.93,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "428 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "c98bcfd4f0b28e33",
+      "drapeaux": [
+        "autre",
+        "4 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "comparaison-hypnose-paris-20.jpg",
+      "nom": "comparaison-hypnose-paris-20",
+      "drapeau": "autre",
+      "largeur": 1193,
+      "hauteur": 2000,
+      "ratio": "0.6",
+      "ratio_valeur": 0.597,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 453810,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 6.3,
+        "l": 100,
+        "h": 93.3,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        20,
+        56
+      ],
+      "cadrage_css": "20% 56%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0.93
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.82
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.93
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.99
+        }
+      ],
+      "qualite": {
+        "nettete": 26.4,
+        "bruit": 1.31,
+        "compression": 0.93,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "47a7c7cb43c38333",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "schema-besoin-emotion-hypnose.jpg",
+      "nom": "schema-besoin-emotion-hypnose",
+      "drapeau": "autre",
+      "largeur": 951,
+      "hauteur": 352,
+      "ratio": "2.7",
+      "ratio_valeur": 2.702,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 44027,
+      "transparence": false,
+      "sujet": {
+        "x": 29.3,
+        "y": 44.5,
+        "l": 18.2,
+        "h": 42.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        55
+      ],
+      "cadrage_css": "43% 55%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "haut",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "droite",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 70,
+        "bruit": 0.38,
+        "compression": 1.46,
+        "faible": true,
+        "raisons": [
+          "951 px de large",
+          "compression visible"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Besoin · Emotion · Non écouté · Ecouté · Emotion · amplifiée · Non écouté · Apaisement · Mise en · action / · Changement · Insatisfaction · du besoin · Dépressi",
+        "blocs": 21,
+        "surface": 8.3,
+        "details": [
+          {
+            "texte": "Besoin",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Emotion",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Non écouté",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Ecouté",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Emotion",
+            "niveau": "marque"
+          },
+          {
+            "texte": "amplifiée",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Non écouté",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Apaisement",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Mise en",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "action /",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Changement",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Insatisfaction",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0404148c6c960c0c",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "compression visible",
+        "filigrane ou marque",
+        "calme gauche/haut"
+      ]
+    }
+  ]
+}

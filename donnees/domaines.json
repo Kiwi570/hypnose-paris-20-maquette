@@ -1,0 +1,6 @@
+[
+  { "cle": "bien-etre", "nom": "Bien-être", "phrase": "Retrouver de l'air au quotidien", "image": "grok/domaine-bien-etre", "alt": "Oreiller de lin et tasse de tisane fumante dans la lumière du matin" },
+  { "cle": "comportement", "nom": "Changer un comportement", "phrase": "Défaire une habitude, apprivoiser une peur", "image": "grok/domaine-comportement", "alt": "Fenêtre ouverte, voilage soulevé par la brise" },
+  { "cle": "epreuves", "nom": "Traverser une épreuve", "phrase": "Quand la vie a pesé plus que prévu", "image": "grok/domaine-difficultes", "alt": "Petit bouquet de fleurs des champs dans un verre d'eau, lumière dorée" },
+  { "cle": "performance", "nom": "Se préparer, performer", "phrase": "Être présent le jour J", "image": "grok/domaine-performances", "alt": "Scène vide, un cercle de lumière chaude sur le plancher" }
+]

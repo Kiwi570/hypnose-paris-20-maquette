@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Hypnose Paris 20 · Laurie Le Borgès",
+  "url": "https://hypnose-paris-20-maquette.vercel.app/",
+  "telephone": "+33683980124",
+  "email": "contact@hypnose-paris-20.com",
+  "priceRange": "100 € la séance",
+  "address": { "@type": "PostalAddress", "streetAddress": "76 rue de la Mare", "postalCode": "75020", "addressLocality": "Paris", "addressCountry": "FR" },
+  "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "20:00" }],
+  "description": "Hypnose ericksonienne et EMDR-RITMO à Paris 20e, au cabinet ou en visio, avec Laurie Le Borgès, hypnothérapeute certifiée EMDR."
+}

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="fr" data-v="2" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EMDR-RITMO · Hypnose Paris 20</title>
+<meta name="description" content="L&#39;EMDR-RITMO associe les stimulations bilatérales de l&#39;EMDR et l&#39;hypnose pour alléger la charge d&#39;un souvenir difficile, sans le revivre.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://hypnose-paris-20-maquette.vercel.app/emdr">
+<style>:root{--fond:#0f1a1d;--texte:#eef1ee;--voile-fond:#0f1a1d;--ouverture-fond:#0b1416;--menu-fond:#0f1a1d}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/noto-serif-display-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/albert-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<style>@font-face{font-family:'Noto Serif Display';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Albert Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Titres secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Texte secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
+<meta name="theme-color" content="#0f1a1d">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hypnose Paris 20">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="EMDR-RITMO · Hypnose Paris 20">
+<meta property="og:description" content="L&#39;EMDR-RITMO associe les stimulations bilatérales de l&#39;EMDR et l&#39;hypnose pour alléger la charge d&#39;un souvenir difficile, sans le revivre.">
+<meta property="og:url" content="https://hypnose-paris-20-maquette.vercel.app/emdr">
+<meta property="og:image" content="https://hypnose-paris-20-maquette.vercel.app/assets/partage/emdr-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Laurie Le Borgès, praticienne EMDR-RITMO">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Hypnose Paris 20 · Laurie Le Borgès","url":"https://hypnose-paris-20-maquette.vercel.app/","telephone":"+33683980124","email":"contact@hypnose-paris-20.com","priceRange":"100 € la séance","address":{"@type":"PostalAddress","streetAddress":"76 rue de la Mare","postalCode":"75020","addressLocality":"Paris","addressCountry":"FR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"20:00"}],"description":"Hypnose ericksonienne et EMDR-RITMO à Paris 20e, au cabinet ou en visio, avec Laurie Le Borgès, hypnothérapeute certifiée EMDR."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>EMDR-RITMO</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">Hypnose Paris 20</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Hypnose et EMDR-RITMO · Paris 20e</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Hypnose Paris 20" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="36" height="36"><span>Hypnose Paris 20</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/hypnose" data-libelle="L&#39;hypnose et la séance">L&#39;hypnose et la séance</a></li><li><a href="/emdr" data-libelle="EMDR-RITMO" aria-current="page">EMDR-RITMO</a></li><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#reserver" data-libelle="Contact">Réserver</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/hypnose" class="menu-lien" data-libelle="L&#39;hypnose et la séance">L&#39;hypnose et la séance</a></li><li style="--i:2"><a href="/emdr" class="menu-lien" data-libelle="EMDR-RITMO" aria-current="page">EMDR-RITMO</a></li><li style="--i:3"><a href="/accompagnements" class="menu-lien" data-libelle="Accompagnements">Accompagnements</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33683980124">Appeler 06 83 98 01 24</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="tete tete--bande ecran" id="debut">
+  <div class="tete-haut">
+    <div class="tete-texte">
+      <p class="surtitre tete-suite" data-anime="gsap">EMDR-RITMO</p>
+      <h1 class="tete-titre tete-titre--geant" data-anime="gsap"><span class="ligne-masque"><span class="tete-ligne">Alléger un souvenir,</span></span><span class="ligne-masque"><span class="tete-ligne">sans le revivre.</span></span></h1>
+    </div>
+    <div class="tete-disque" data-iris-centre="disque">
+      <figure class="media disque-media" data-prioritaire style="--cadrage:50% 26%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/laurie-debout-784.webp" srcset="/assets/images/laurie-debout-480.webp 480w, /assets/images/laurie-debout-640.webp 640w, /assets/images/laurie-debout-784.webp 784w" sizes="(max-width: 760px) 34vw, 22vw" alt="Laurie Le Borgès, praticienne EMDR-RITMO, dans l&#39;embrasure d&#39;une porte" width="784" height="980" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+    </div>
+  </div>
+  <div class="bande" aria-hidden="true"><span class="bande-rail"></span><span class="point bande-point" data-effet="bande-lumiere"></span></div>
+  <div class="tete-bas">
+    <p class="tete-intro tete-suite masque-ecran-bas" data-anime="gsap">Le RITMO associe l&#39;EMDR (Retraitement de l&#39;Information Traumatique par les Mouvements Oculaires) et l&#39;hypnose. Le déroulé d&#39;une séance suit, dans les grandes lignes, celui d&#39;une séance d&#39;hypnose.</p>
+    <div class="tete-suite" data-anime="gsap">
+      <p class="tete-actions"><a class="bouton" href="https://calendly.com/hypnose-paris-20" target="_blank" rel="noopener" aria-label="Réserver une séance en ligne (Calendly, nouvel onglet)" data-action-principale data-survol="magnetique">Réserver une séance<span class="fleche" aria-hidden="true">↗</span></a></p>
+      <p class="tete-info" data-info-cle>Séance d&#39;environ 1 h · 100 € · au cabinet ou en visio</p>
+    </div>
+  </div>
+</section>
+<section class="stim conteneur" id="stimulations">
+  <div class="section-tete">
+    <div>
+      <p class="surtitre">Les stimulations bilatérales</p>
+      <h2 data-anime="lignes">De gauche à droite, trois façons</h2>
+    </div>
+    <p class="section-texte" data-anime>Pendant que vous vous concentrez sur ce qui est lié à l&#39;émotion, une stimulation alterne d&#39;un côté à l&#39;autre.</p>
+  </div>
+  <ul class="stim-grille" data-anime="cascade" data-visuel>
+    <li class="stim-carte">
+      <div class="stim-dessin stim-dessin--yeux" aria-hidden="true"><span class="stim-rail"></span><span class="point stim-point" data-effet="trois-stimulations"></span></div>
+      <h3>Visuelle</h3><p>Les yeux suivent un mouvement qui va et vient.</p>
+    </li>
+    <li class="stim-carte">
+      <div class="stim-dessin stim-dessin--son" aria-hidden="true"><span class="onde onde--g" data-effet="trois-stimulations"><i></i><i></i><i></i></span><span class="stim-tete"></span><span class="onde onde--d"><i></i><i></i><i></i></span></div>
+      <h3>Auditive</h3><p>Un son passe d&#39;une oreille à l&#39;autre.</p>
+    </li>
+    <li class="stim-carte">
+      <div class="stim-dessin stim-dessin--tape" aria-hidden="true"><span class="tape tape--g" data-effet="trois-stimulations"></span><span class="tape tape--d"></span></div>
+      <h3>Corporelle</h3><p>De légers tapotements, sur les mains ou les genoux.</p>
+    </li>
+  </ul>
+</section>
+<section class="pas fond-nuit" id="pas">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Ce que l&#39;EMDR-RITMO n&#39;est pas</h2>
+    <ol class="idees-liste">
+      <li class="idee">
+        <p class="idee-faux"><span class="idee-texte">Revivre l&#39;événement</span><span class="idee-rature" aria-hidden="true" data-effet="idees-rayees"></span></p>
+        <p class="idee-vrai">Il ne s&#39;agit pas de le raconter encore et encore, ni de s&#39;y replonger.</p>
+      </li><li class="idee">
+        <p class="idee-faux"><span class="idee-texte">Effacer le souvenir</span><span class="idee-rature" aria-hidden="true" data-effet="idees-rayees"></span></p>
+        <p class="idee-vrai">Le souvenir reste. Sa charge émotionnelle baisse, et le lien avec lui change.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="pourquoi fond-perle" id="pourquoi">
+  <div class="conteneur pourquoi-grille">
+    <div>
+      <p class="surtitre">Pour quoi ?</p>
+      <h2 data-anime="lignes">Quand un événement pèse encore</h2>
+      <p class="section-texte" data-anime>Une thérapie brève : en général, quelques séances suffisent.</p>
+    </div>
+    <div>
+      <h3>Situations</h3>
+      <ul class="liste-points" data-anime="cascade">
+        <li>Un traumatisme unique : accident, agression, deuil</li><li>Des peurs, des blocages émotionnels</li><li>Des comportements compulsifs</li><li>Un manque de confiance en soi</li>
+      </ul>
+      <h3>Ce qui peut alerter</h3>
+      <ul class="signes" data-anime="cascade">
+        <li>Flashs</li><li>Cauchemars</li><li>Évitement</li><li>Troubles de la concentration</li><li>Troubles du sommeil</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="reconnu conteneur" id="reconnu">
+  <figure class="media reconnu-media" data-fx="parallaxe" style="--cadrage:50% 60%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cabinet-fauteuils-1168.webp" srcset="/assets/images/cabinet-fauteuils-480.webp 480w, /assets/images/cabinet-fauteuils-640.webp 640w, /assets/images/cabinet-fauteuils-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 38vw" alt="Deux fauteuils face à face devant le mur de pierre du cabinet" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div>
+    <h2 data-anime="lignes">Une méthode reconnue</h2>
+    <p data-anime>La Haute Autorité de santé et l&#39;Organisation mondiale de la santé recommandent l&#39;EMDR dans la prise en charge de l&#39;état de stress post-traumatique. Le RITMO s&#39;en inspire et y associe l&#39;hypnose.</p>
+    <p class="garde" data-anime>En cas de trouble important, un suivi médical reste indispensable : Laurie oriente vers un professionnel de santé quand c&#39;est nécessaire.</p>
+    <div class="carte-fin-interieur carte-fin-interieur--petite">
+      <span class="point carte-fin-point" aria-hidden="true" data-effet="lumiere-revient"></span>
+      <div><h3>Une première séance pour en parler</h3><p>Vous décidez ensemble si l&#39;EMDR-RITMO convient à votre situation.</p></div>
+      <p class="carte-fin-actions"><a class="bouton" href="https://calendly.com/hypnose-paris-20" target="_blank" rel="noopener" aria-label="Réserver une séance en ligne (Calendly, nouvel onglet)">Réserver une séance<span class="fleche" aria-hidden="true">↗</span></a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p><strong>Hypnose Paris 20</strong><br>Laurie Le Borgès · Hypnothérapeute certifiée EMDR · formatrice</p>
+      <p>76 rue de la Mare, 75020 Paris<br><a href="tel:+33683980124">06 83 98 01 24</a><br><a href="mailto:contact@hypnose-paris-20.com">contact@hypnose-paris-20.com</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/hypnose" data-libelle="L&#39;hypnose et la séance">L&#39;hypnose et la séance</a></li><li><a href="/emdr" data-libelle="EMDR-RITMO" aria-current="page">EMDR-RITMO</a></li><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Pratique</strong></p>
+      <p>Du lundi au vendredi, de 8 h à 20 h<br>Cabinet ouvert à toutes et à tous, sans discrimination.</p>
+      <ul>
+        <li><a href="https://calendly.com/hypnose-paris-20" target="_blank" rel="noopener" aria-label="Réserver une séance en ligne (Calendly, nouvel onglet)">Réserver en ligne ↗</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur"><p class="pied-garde">L&#39;hypnose ne remplace pas un avis médical. Laurie Le Borgès n&#39;est ni médecin, ni psychologue, ni psychothérapeute.</p></div>
+  <div class="conteneur pied-bas"><ul class="pied-mentions"><li>Mentions légales : à compléter</li><li>Politique de confidentialité : à compléter</li></ul><p>Maquette de démonstration : formulaire et réservation simulés.</p><p>© Laurie Le Borgès · Hypnose Paris 20</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33683980124">Appeler</a>
+  <a class="bouton" href="/contact#reserver" data-libelle="Contact">Réserver</a>
+</div>
+</body>
+</html>

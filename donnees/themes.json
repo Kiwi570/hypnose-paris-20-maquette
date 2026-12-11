@@ -1,0 +1,18 @@
+[
+  { "nom": "Stress", "domaine": "bien-etre", "phrase": "Quand la pression ne redescend plus, même le soir." },
+  { "nom": "Anxiété", "domaine": "bien-etre", "phrase": "Les inquiétudes qui tournent et prennent toute la place." },
+  { "nom": "Sommeil", "domaine": "bien-etre", "phrase": "S'endormir, rester endormi, se réveiller reposé." },
+  { "nom": "Confiance en soi", "domaine": "bien-etre", "phrase": "Oser, s'affirmer, se sentir légitime." },
+  { "nom": "Gestion des émotions", "domaine": "bien-etre", "phrase": "Colère, tristesse ou peur qui débordent." },
+  { "nom": "Phobies", "domaine": "comportement", "phrase": "Le vide, l'avion, les espaces clos, un animal…" },
+  { "nom": "Tabac", "domaine": "comportement", "phrase": "Accompagner la décision d'arrêter." },
+  { "nom": "Addictions", "domaine": "comportement", "phrase": "Ce qu'on fait sans vraiment le choisir." },
+  { "nom": "Troubles alimentaires", "domaine": "comportement", "phrase": "Le rapport à la nourriture et au corps, en complément d'un suivi médical." },
+  { "nom": "Dépendance affective", "domaine": "epreuves", "phrase": "Quand l'autre devient indispensable à son équilibre." },
+  { "nom": "Deuil", "domaine": "epreuves", "phrase": "Traverser l'absence à son rythme." },
+  { "nom": "Rupture", "domaine": "epreuves", "phrase": "Après une séparation, se retrouver." },
+  { "nom": "Trauma", "domaine": "epreuves", "phrase": "Un événement qui pèse encore, avec l'EMDR-RITMO si besoin." },
+  { "nom": "Trac", "domaine": "performance", "phrase": "Prise de parole, scène, examen, entretien." },
+  { "nom": "Concentration", "domaine": "performance", "phrase": "Rester présent à ce que l'on fait." },
+  { "nom": "Préparation mentale", "domaine": "performance", "phrase": "Sport, concours, grand rendez-vous." }
+]

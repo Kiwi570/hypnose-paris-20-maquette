@@ -1,0 +1,393 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "English version",
+    "actionEntete": "Réserver",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "confort": "Pratique",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : formulaire et réservation simulés.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Hypnose et EMDR-RITMO · Paris 20e",
+    "nomComplet": "Laurie Le Borgès",
+    "statut": "Hypnothérapeute certifiée EMDR · formatrice",
+    "horaires": "Du lundi au vendredi, de 8 h à 20 h",
+    "horairesCourt": "Lun.–ven., 8 h–20 h",
+    "reserverEnLigne": "Réserver en ligne",
+    "reserverAria": "Réserver une séance en ligne (Calendly, nouvel onglet)",
+    "mentions": "Mentions légales : à compléter",
+    "confidentialite": "Politique de confidentialité : à compléter",
+    "reseaux": "Instagram, YouTube, Facebook et LinkedIn",
+    "inclusif": "Cabinet ouvert à toutes et à tous, sans discrimination.",
+    "garde": "L'hypnose ne remplace pas un avis médical. Laurie Le Borgès n'est ni médecin, ni psychologue, ni psychothérapeute."
+  },
+  "pages": {
+    "404": {
+      "titre": "Page introuvable · Hypnose Paris 20",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    },
+    "accueil": {
+      "titre": "Hypnose Paris 20 · Laurie Le Borgès, hypnose et EMDR-RITMO",
+      "description": "Hypnose ericksonienne et EMDR-RITMO à Paris 20e, rue de la Mare, ou en visio. Séance d'environ 1 h, 100 €. Laurie Le Borgès, hypnothérapeute certifiée EMDR.",
+      "nav": "Accueil",
+      "partageAlt": "Laurie Le Borgès, hypnothérapeute à Paris 20e, dans son cabinet",
+      "accroche": "Retrouver le calme qui vous appartient."
+    },
+    "hypnose": {
+      "titre": "L'hypnose et la séance · Hypnose Paris 20",
+      "description": "Ce qu'est l'hypnose, comment se passe une séance, combien de séances, le tarif (100 €), la visio et la charte éthique de Laurie Le Borgès.",
+      "nav": "L'hypnose et la séance",
+      "partageAlt": "La salle du cabinet d'hypnose, rue de la Mare",
+      "accroche": "L’hypnose, et comment se passe une séance."
+    },
+    "emdr": {
+      "titre": "EMDR-RITMO · Hypnose Paris 20",
+      "description": "L'EMDR-RITMO associe les stimulations bilatérales de l'EMDR et l'hypnose pour alléger la charge d'un souvenir difficile, sans le revivre.",
+      "nav": "EMDR-RITMO",
+      "partageAlt": "Laurie Le Borgès, praticienne EMDR-RITMO",
+      "accroche": "EMDR-RITMO : alléger un souvenir, sans le revivre."
+    },
+    "accompagnements": {
+      "titre": "Accompagnements · Hypnose Paris 20",
+      "description": "Stress, sommeil, phobies, tabac, deuil, trac… Les seize accompagnements de Laurie Le Borgès, en quatre familles, au cabinet ou en visio.",
+      "nav": "Accompagnements",
+      "partageAlt": "Goutte d'encre qui s'épanouit dans l'eau sombre",
+      "accroche": "Seize accompagnements, quatre familles."
+    },
+    "contact": {
+      "titre": "Contact et rendez-vous · Hypnose Paris 20",
+      "description": "Prendre rendez-vous avec Laurie Le Borgès : 06 83 98 01 24, 76 rue de la Mare, 75020 Paris (métro Jourdain, Pyrénées, Couronnes), ou en visio.",
+      "nav": "Contact",
+      "partageAlt": "Le cabinet d'hypnose de la rue de la Mare",
+      "accroche": "Prendre rendez-vous, rue de la Mare ou en visio."
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Hypnose ericksonienne et EMDR-RITMO · Paris 20e",
+      "titre1": "Retrouver le calme",
+      "titre2": "qui vous appartient.",
+      "texte": "Laurie Le Borgès vous accompagne au cabinet, rue de la Mare, ou en visio. Une approche douce, à votre rythme : vous gardez le contrôle du début à la fin.",
+      "action": "Réserver une séance",
+      "action2": "Comment se passe une séance",
+      "info": "Environ 1 h · 100 € · lun.–ven., 8 h–20 h",
+      "alt": "Laurie Le Borgès, hypnothérapeute, assise dans un fauteuil bleu devant le mur de pierre du cabinet"
+    },
+    "moment": {
+      "surtitre": "EMDR-RITMO, le principe",
+      "titre": "Suivez la lumière.",
+      "texte": "En EMDR-RITMO, un va-et-vient de gauche à droite accompagne le travail sur un souvenir : des yeux, à l'oreille ou par de légers tapotements. On ne revit pas l'événement, on en allège la charge.",
+      "aide": "Suivez le point des yeux, ou touchez à gauche puis à droite.",
+      "modes": "Choisir la stimulation",
+      "modeYeux": "Des yeux",
+      "modeSon": "À l'oreille",
+      "modeTape": "Tapotements",
+      "gauche": "Gauche",
+      "droite": "Droite",
+      "gaucheAria": "Toucher à gauche",
+      "droiteAria": "Toucher à droite",
+      "son": "Le son joue seulement après votre geste, au casque c'est plus net.",
+      "fin": "C'est le principe. En séance, ce travail porte sur un souvenir précis, avec Laurie, dans un cadre sûr. Ici, c'est seulement pour voir.",
+      "lien": "Découvrir l'EMDR-RITMO",
+      "etat": "La ligne s'apaise",
+      "rejouer": "Rejouer"
+    },
+    "domaines": {
+      "surtitre": "Seize accompagnements",
+      "titre": "Ce qui vous amène",
+      "texte": "On pousse rarement la porte pour une seule raison. Les seize sujets que Laurie accompagne se rangent en quatre familles.",
+      "lien": "Voir les seize accompagnements"
+    },
+    "idees": {
+      "surtitre": "Idées reçues",
+      "titre": "Ce que l'hypnose n'est pas",
+      "texte": "L'hypnose est un état d'attention tournée vers l'intérieur, que chacun connaît déjà : absorbé dans un film, on ne voit plus la salle.",
+      "faux": "Idée reçue",
+      "vrai": "En réalité"
+    },
+    "seance": {
+      "surtitre": "Une séance",
+      "titre": "Une heure, trois temps, à votre rythme",
+      "texte": "Chaque accompagnement est personnalisé, sans protocole tout fait. Au cœur de la séance, l'état d'hypnose dure 30 à 40 minutes.",
+      "debut": "Arrivée",
+      "fin": "Environ 1 h",
+      "t0": "Faire le point",
+      "t0d": "Ce qui vous amène, l'objectif du jour",
+      "t1": "Induction",
+      "t1d": "L'attention se pose",
+      "t2": "Travail",
+      "t2d": "Sur le sujet choisi ensemble",
+      "t3": "Retour",
+      "t3d": "À l'état ordinaire",
+      "t4": "Échange",
+      "t4d": "Si vous le souhaitez",
+      "hypnose": "État d'hypnose · 30 à 40 min",
+      "c1": "séances en moyenne",
+      "c1v": "3 à 5",
+      "c2": "entre deux séances, environ",
+      "c2v": "2 semaines",
+      "c3": "la séance",
+      "c3v": "100 €",
+      "libre": "Aucun rendez-vous imposé : vous décidez de la suite à chaque séance.",
+      "lien": "Le déroulé complet"
+    },
+    "laurie": {
+      "surtitre": "Votre praticienne",
+      "titre": "Laurie Le Borgès",
+      "statut": "Hypnothérapeute certifiée EMDR · formatrice",
+      "texte": "Maître praticienne en hypnose ericksonienne, psychopraticienne, formée à l'EMDR-RITMO et à l'hypnose corporelle, secouriste PPSM. Elle enseigne à l'IAE de Paris (Sorbonne Business School) et à l'EDNH, et adhère au Syndicat des Métiers de l'Hypnose.",
+      "note": "sur 5",
+      "avis": "110 avis Google",
+      "avisTitre": "Extraits d'avis",
+      "label": "Praticienne recommandée par ARCHE Formation",
+      "alt": "Laurie Le Borgès debout dans l'embrasure d'une porte"
+    },
+    "venir": {
+      "surtitre": "Au cabinet ou en visio",
+      "titre": "Rue de la Mare, ou chez vous",
+      "cabinetTitre": "Au cabinet",
+      "metro": "Métro Jourdain ou Pyrénées (ligne 11), Couronnes (ligne 2)",
+      "bus": "Bus 26 et 96",
+      "visioTitre": "En visio",
+      "visio": "La séance se déroule comme au cabinet. Prévoyez un endroit calme et confortable, et une bonne connexion.",
+      "paiementTitre": "Paiement",
+      "paiement": "Carte bancaire, Lydia, Wero, espèces ou chèque. Certaines mutuelles remboursent une partie des séances : renseignez-vous auprès de la vôtre.",
+      "plan": "Plan schématique : la ligne 11 jusqu'au cabinet",
+      "lien": "Accès et contact",
+      "visioAlt": "Laurie Le Borgès en séance en visio, ordinateur sur les genoux"
+    },
+    "appel": {
+      "titre": "La première séance commence par faire connaissance.",
+      "texte": "Réservez en ligne, ou appelez Laurie au 06 83 98 01 24.",
+      "action": "Réserver une séance"
+    }
+  },
+  "hypnose": {
+    "tete": {
+      "surtitre": "L'hypnose et la séance",
+      "texte": "Séances individuelles, pour adultes et adolescents, au cabinet ou en visio. Vous gardez le contrôle du début à la fin : voici comment elles se passent.",
+      "action": "Réserver une séance",
+      "info": "Environ 1 h · 100 € la séance",
+      "alt": "La salle du cabinet : mur de pierre, grande fenêtre, fauteuils et plantes",
+      "titre1": "Une attention tournée",
+      "titre2": "vers l’intérieur."
+    },
+    "quoi": {
+      "titre": "Qu'est-ce que l'hypnose ?",
+      "texte": "Un état d'attention intérieure que chacun vit au quotidien, plongé dans un livre ou au volant sur une route connue. En séance, cet état devient un espace de travail, guidé avec douceur et à l'écoute de ce que vous vivez.",
+      "controle": "Vous gardez le contrôle",
+      "k1": "Vous restez conscient",
+      "k1d": "Vous entendez, vous vous souvenez.",
+      "k2": "Vous pouvez parler et bouger",
+      "k2d": "Rien n'est figé, rien n'est imposé.",
+      "k3": "Vous pouvez interrompre",
+      "k3d": "À tout moment, d'un mot."
+    },
+    "deroule": {
+      "surtitre": "Le déroulé",
+      "titre": "De la première séance à la dernière",
+      "texte": "En moyenne 3 à 5 séances, espacées d'environ deux semaines. Le nombre varie selon chacun, et aucun rendez-vous n'est imposé.",
+      "etape": "Étape"
+    },
+    "rythme": {
+      "titre": "Le rythme d'un accompagnement",
+      "legende": "Exemple de rythme sur dix semaines, à titre d'illustration : une séance toutes les deux semaines environ.",
+      "semaine": "sem."
+    },
+    "recherche": {
+      "titre": "Ce que dit la recherche",
+      "texte": "En 2015, une expertise de l'Inserm a analysé 52 essais cliniques sur l'hypnose. Elle lui reconnaît un intérêt pendant une anesthésie ou une sédation et dans le syndrome du côlon irritable, en soulignant des risques très limités. La même expertise juge l'EMDR efficace dans l'état de stress post-traumatique de l'adulte.",
+      "chiffre": "52",
+      "chiffreLegende": "essais cliniques analysés par l'Inserm en 2015",
+      "garde": "L'hypnose est une aide, pas un remède miracle : elle ne remplace pas un avis médical ni un traitement en cours."
+    },
+    "tarifs": {
+      "titre": "Tarif et paiement",
+      "prix": "100 €",
+      "prixLegende": "la séance d'environ 1 h, au cabinet ou en visio",
+      "paiement": "Carte bancaire, Lydia, Wero, espèces ou chèque.",
+      "mutuelles": "Certaines mutuelles remboursent une partie des séances : renseignez-vous auprès de la vôtre.",
+      "annulation": "Une séance annulée ou reportée moins de 48 h avant est due, sauf cas de force majeure."
+    },
+    "visio": {
+      "titre": "En visio, chez vous",
+      "texte": "La séance se déroule comme au cabinet, avec quelques adaptations. Prévoyez un endroit calme et confortable, et une bonne connexion internet.",
+      "pourQui": "Pour qui ?",
+      "p1": "Quand sortir de chez soi est difficile, par exemple en cas de problème physique ou d'agoraphobie.",
+      "p2": "En cas d'imprévu ou de contraintes personnelles ou professionnelles.",
+      "p3": "Pour gagner du temps, sans trajet.",
+      "p4": "Pour garder un suivi régulier en étant expatrié, en déplacement ou loin de Paris.",
+      "alt": "Laurie Le Borgès en séance en visio, ordinateur sur les genoux"
+    },
+    "charte": {
+      "surtitre": "Charte éthique",
+      "titre": "Sept engagements",
+      "texte": "La charte de Laurie s'aligne sur celle du Syndicat des Métiers de l'Hypnose (SDMH), dont elle est adhérente. Avant la première séance, vous recevez une information claire sur l'accompagnement et ses limites, et vous donnez votre consentement."
+    },
+    "fin": {
+      "titre": "On commence quand vous voulez.",
+      "texte": "100 € la séance d'environ 1 h, au cabinet ou en visio.",
+      "action": "Réserver une séance",
+      "lien": "Découvrir l'EMDR-RITMO"
+    }
+  },
+  "emdr": {
+    "tete": {
+      "surtitre": "EMDR-RITMO",
+      "texte": "Le RITMO associe l'EMDR (Retraitement de l'Information Traumatique par les Mouvements Oculaires) et l'hypnose. Le déroulé d'une séance suit, dans les grandes lignes, celui d'une séance d'hypnose.",
+      "action": "Réserver une séance",
+      "info": "Séance d'environ 1 h · 100 € · au cabinet ou en visio",
+      "alt": "Laurie Le Borgès, praticienne EMDR-RITMO, dans l'embrasure d'une porte",
+      "titre1": "Alléger un souvenir,",
+      "titre2": "sans le revivre."
+    },
+    "stim": {
+      "surtitre": "Les stimulations bilatérales",
+      "titre": "De gauche à droite, trois façons",
+      "texte": "Pendant que vous vous concentrez sur ce qui est lié à l'émotion, une stimulation alterne d'un côté à l'autre.",
+      "s1": "Visuelle",
+      "s1d": "Les yeux suivent un mouvement qui va et vient.",
+      "s2": "Auditive",
+      "s2d": "Un son passe d'une oreille à l'autre.",
+      "s3": "Corporelle",
+      "s3d": "De légers tapotements, sur les mains ou les genoux."
+    },
+    "pas": {
+      "titre": "Ce que l'EMDR-RITMO n'est pas",
+      "n1": "Revivre l'événement",
+      "n1d": "Il ne s'agit pas de le raconter encore et encore, ni de s'y replonger.",
+      "n2": "Effacer le souvenir",
+      "n2d": "Le souvenir reste. Sa charge émotionnelle baisse, et le lien avec lui change."
+    },
+    "pourquoi": {
+      "surtitre": "Pour quoi ?",
+      "titre": "Quand un événement pèse encore",
+      "texte": "Une thérapie brève : en général, quelques séances suffisent.",
+      "indications": "Situations",
+      "i1": "Un traumatisme unique : accident, agression, deuil",
+      "i2": "Des peurs, des blocages émotionnels",
+      "i3": "Des comportements compulsifs",
+      "i4": "Un manque de confiance en soi",
+      "signes": "Ce qui peut alerter",
+      "g1": "Flashs",
+      "g2": "Cauchemars",
+      "g3": "Évitement",
+      "g4": "Troubles de la concentration",
+      "g5": "Troubles du sommeil"
+    },
+    "reconnu": {
+      "titre": "Une méthode reconnue",
+      "texte": "La Haute Autorité de santé et l'Organisation mondiale de la santé recommandent l'EMDR dans la prise en charge de l'état de stress post-traumatique. Le RITMO s'en inspire et y associe l'hypnose.",
+      "garde": "En cas de trouble important, un suivi médical reste indispensable : Laurie oriente vers un professionnel de santé quand c'est nécessaire."
+    },
+    "fin": {
+      "titre": "Une première séance pour en parler",
+      "texte": "Vous décidez ensemble si l'EMDR-RITMO convient à votre situation.",
+      "action": "Réserver une séance"
+    },
+    "bande": {
+      "libelle": "Le va-et-vient d’une stimulation bilatérale"
+    }
+  },
+  "accompagnements": {
+    "tete": {
+      "surtitre": "Accompagnements",
+      "texte": "Adultes et adolescents, au cabinet ou en visio. Choisissez une famille, ou parcourez tout.",
+      "action": "Voir les accompagnements",
+      "info": "Séance d'environ 1 h · 100 €",
+      "alt": "Goutte d'encre pêche qui s'épanouit dans l'eau sombre",
+      "titre1": "Seize sujets,",
+      "titre2": "quatre familles."
+    },
+    "filtres": {
+      "titre": "Filtrer par famille",
+      "tous": "Tout voir",
+      "compte": "sujets",
+      "vide": "Aucun sujet dans cette famille."
+    },
+    "atelier": {
+      "surtitre": "Atelier collectif",
+      "titre": "L'atelier gestion du stress",
+      "texte": "Une heure en visio pour comprendre le mécanisme du stress, repérer ses déclencheurs et découvrir des outils simples, à glisser dans son quotidien. Pour les étudiants, salariés, enseignants, parents…",
+      "infos": "En visio · 1 h · 25 €",
+      "passe": "Dernière session : lundi 5 octobre 2026, 19 h (terminée)",
+      "prochaine": "La prochaine date sera annoncée ici.",
+      "action": "Être prévenu de la prochaine date"
+    },
+    "themes": {
+      "titre": "Tous les accompagnements",
+      "sujet": "En parler à Laurie",
+      "suite": "Un de ces sujets vous parle, ou le vôtre n’y est pas ? La première séance sert justement à définir ce qui vous amène.",
+      "ecrire": "Écrire à Laurie"
+    }
+  },
+  "contact": {
+    "tete": {
+      "surtitre": "Contact et rendez-vous",
+      "texte": "En ligne à tout moment, ou par téléphone du lundi au vendredi.",
+      "action": "Réserver en ligne",
+      "info": "Lun.–ven., 8 h–20 h · 76 rue de la Mare, Paris 20e",
+      "titre1": "Prendre",
+      "titre2": "rendez-vous.",
+      "numeroAria": "Appeler Laurie au 06 83 98 01 24"
+    },
+    "reserver": {
+      "titre": "Trois façons de réserver",
+      "enLigne": "En ligne",
+      "enLigneD": "Choisissez votre créneau, au cabinet ou en visio.",
+      "telephone": "Par téléphone",
+      "email": "Par e-mail",
+      "formTitre": "Écrire à Laurie",
+      "nom": "Votre nom",
+      "mail": "Votre e-mail",
+      "tel": "Votre téléphone (facultatif)",
+      "sujet": "Votre demande",
+      "sHypnose": "Une séance d'hypnose",
+      "sEmdr": "Une séance d'EMDR-RITMO",
+      "sVisio": "Une séance en visio",
+      "sAtelier": "L'atelier gestion du stress",
+      "sAutre": "Autre question",
+      "message": "Votre message",
+      "envoyer": "Envoyer",
+      "donnees": "Vos coordonnées servent seulement à vous répondre. Elles ne sont ni cédées ni conservées au-delà de l'échange.",
+      "confidentialite": "Politique de confidentialité : à compléter",
+      "simule": "Maquette : rien n'a été envoyé. Sur le site final, Laurie recevra votre message.",
+      "secret": "N'écrivez ici rien de confidentiel sur votre santé : vous en parlerez en séance.",
+      "enLigneAction": "Choisir un créneau"
+    },
+    "acces": {
+      "surtitre": "Accès",
+      "titre": "76 rue de la Mare, 75020 Paris",
+      "metro11": "Jourdain ou Pyrénées",
+      "metro11l": "Ligne 11",
+      "metro2": "Couronnes",
+      "metro2l": "Ligne 2",
+      "bus": "Bus 26 et 96",
+      "plan": "Plan schématique, sans échelle",
+      "horairesTitre": "Horaires",
+      "cabinetAlt": "Le cabinet vu depuis l'entrée : fauteuils et grande fenêtre",
+      "fauteuilsAlt": "Deux fauteuils face à face devant le mur de pierre du cabinet"
+    },
+    "avant": {
+      "surtitre": "Avant de réserver",
+      "titre": "Les questions qu’on se pose",
+      "texte": "Ce qu’il faut savoir avant une première séance, d’après la pratique de Laurie.",
+      "visio": "Comment se passe une séance"
+    }
+  },
+  "introuvable": {
+    "titre": "Cette page s'est égarée.",
+    "texte": "Elle n'existe pas ou plus. Revenez à l'accueil, la lumière vous y attend.",
+    "retour": "Revenir à l'accueil",
+    "alt": "Horizon légèrement penché sur une eau immobile à l'aube"
+  }
+}

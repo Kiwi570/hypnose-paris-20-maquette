@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="fr" data-v="2" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact et rendez-vous · Hypnose Paris 20</title>
+<meta name="description" content="Prendre rendez-vous avec Laurie Le Borgès : 06 83 98 01 24, 76 rue de la Mare, 75020 Paris (métro Jourdain, Pyrénées, Couronnes), ou en visio.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://hypnose-paris-20-maquette.vercel.app/contact">
+<style>:root{--fond:#0f1a1d;--texte:#eef1ee;--voile-fond:#0f1a1d;--ouverture-fond:#0b1416;--menu-fond:#0f1a1d}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/noto-serif-display-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/albert-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<style>@font-face{font-family:'Noto Serif Display';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Albert Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Titres secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Texte secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
+<meta name="theme-color" content="#0f1a1d">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hypnose Paris 20">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact et rendez-vous · Hypnose Paris 20">
+<meta property="og:description" content="Prendre rendez-vous avec Laurie Le Borgès : 06 83 98 01 24, 76 rue de la Mare, 75020 Paris (métro Jourdain, Pyrénées, Couronnes), ou en visio.">
+<meta property="og:url" content="https://hypnose-paris-20-maquette.vercel.app/contact">
+<meta property="og:image" content="https://hypnose-paris-20-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le cabinet d&#39;hypnose de la rue de la Mare">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Hypnose Paris 20 · Laurie Le Borgès","url":"https://hypnose-paris-20-maquette.vercel.app/","telephone":"+33683980124","email":"contact@hypnose-paris-20.com","priceRange":"100 € la séance","address":{"@type":"PostalAddress","streetAddress":"76 rue de la Mare","postalCode":"75020","addressLocality":"Paris","addressCountry":"FR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"20:00"}],"description":"Hypnose ericksonienne et EMDR-RITMO à Paris 20e, au cabinet ou en visio, avec Laurie Le Borgès, hypnothérapeute certifiée EMDR."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">Hypnose Paris 20</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Hypnose et EMDR-RITMO · Paris 20e</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Hypnose Paris 20" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="36" height="36"><span>Hypnose Paris 20</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/hypnose" data-libelle="L&#39;hypnose et la séance">L&#39;hypnose et la séance</a></li><li><a href="/emdr" data-libelle="EMDR-RITMO">EMDR-RITMO</a></li><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#reserver" data-libelle="Contact">Réserver</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/hypnose" class="menu-lien" data-libelle="L&#39;hypnose et la séance">L&#39;hypnose et la séance</a></li><li style="--i:2"><a href="/emdr" class="menu-lien" data-libelle="EMDR-RITMO">EMDR-RITMO</a></li><li style="--i:3"><a href="/accompagnements" class="menu-lien" data-libelle="Accompagnements">Accompagnements</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33683980124">Appeler 06 83 98 01 24</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="tete tete--numero ecran" id="debut">
+  <div class="conteneur">
+    <p class="surtitre tete-suite" data-anime="gsap">Contact et rendez-vous</p>
+    <h1 class="tete-titre" data-anime="gsap"><span class="ligne-masque"><span class="tete-ligne">Prendre rendez-vous.</span></span></h1>
+    <p class="numero" data-iris-centre data-visuel><a href="tel:+33683980124" aria-label="Appeler Laurie au 06 83 98 01 24"><span class="numero-texte" data-effet="numero-ecrit">06 83 98 01 24</span></a></p>
+    <p class="tete-intro tete-suite masque-ecran-bas" data-anime="gsap">En ligne à tout moment, ou par téléphone du lundi au vendredi.</p>
+    <p class="tete-actions tete-suite" data-anime="gsap"><a class="bouton" href="https://calendly.com/hypnose-paris-20" target="_blank" rel="noopener" aria-label="Réserver une séance en ligne (Calendly, nouvel onglet)" data-action-principale data-survol="magnetique">Réserver en ligne<span class="fleche" aria-hidden="true">↗</span></a></p>
+    <p class="tete-info tete-suite" data-anime="gsap" data-info-cle>Lun.–ven., 8 h–20 h · 76 rue de la Mare, Paris 20e</p>
+  </div>
+</section>
+<section class="reserver fond-perle" id="reserver">
+  <div class="conteneur reserver-grille">
+    <div>
+      <h2 data-anime="lignes">Trois façons de réserver</h2>
+      <ul class="facons" data-anime="cascade">
+        <li><h3>En ligne</h3><p>Choisissez votre créneau, au cabinet ou en visio.</p><a class="bouton" href="https://calendly.com/hypnose-paris-20" target="_blank" rel="noopener" aria-label="Réserver une séance en ligne (Calendly, nouvel onglet)">Choisir un créneau<span class="fleche" aria-hidden="true">↗</span></a></li>
+        <li><h3>Par téléphone</h3><p><a class="facon-lien" href="tel:+33683980124">06 83 98 01 24</a><br>Du lundi au vendredi, de 8 h à 20 h</p></li>
+        <li><h3>Par e-mail</h3><p><a class="facon-lien" href="mailto:contact@hypnose-paris-20.com">contact@hypnose-paris-20.com</a></p></li>
+      </ul>
+    </div>
+    <form class="formulaire" data-formulaire action="#" novalidate>
+      <h3>Écrire à Laurie</h3>
+      <div class="champ"><label for="f-nom">Votre nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+      <div class="champ"><label for="f-mail">Votre e-mail</label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
+      <div class="champ"><label for="f-tel">Votre téléphone (facultatif)</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+      <div class="champ"><label for="f-sujet">Votre demande</label>
+        <select id="f-sujet" name="sujet">
+          <option value="hypnose">Une séance d&#39;hypnose</option>
+          <option value="emdr">Une séance d&#39;EMDR-RITMO</option>
+          <option value="visio">Une séance en visio</option>
+          <option value="atelier">L&#39;atelier gestion du stress</option>
+          <option value="autre">Autre question</option>
+        </select>
+      </div>
+      <div class="champ"><label for="f-message">Votre message</label><textarea id="f-message" name="message" rows="4" aria-describedby="f-secret"></textarea><p class="mention-donnees" id="f-secret">N&#39;écrivez ici rien de confidentiel sur votre santé : vous en parlerez en séance.</p></div>
+      <p class="mention-donnees">Vos coordonnées servent seulement à vous répondre. Elles ne sont ni cédées ni conservées au-delà de l&#39;échange. Politique de confidentialité : à compléter</p>
+      <p><button class="bouton" type="submit">Envoyer</button></p>
+      <p data-message-envoi hidden>Maquette : rien n&#39;a été envoyé. Sur le site final, Laurie recevra votre message.</p>
+    </form>
+  </div>
+</section>
+<section class="acces conteneur" id="acces">
+  <div class="acces-texte">
+    <p class="surtitre">Accès</p>
+    <h2 data-anime="lignes">76 rue de la Mare, 75020 Paris</h2>
+    <ul class="lignes-metro" data-anime="cascade">
+      <li><span class="pastille pastille--11">11</span><span><strong>Jourdain ou Pyrénées</strong> · Ligne 11</span></li>
+      <li><span class="pastille pastille--2">2</span><span><strong>Couronnes</strong> · Ligne 2</span></li>
+      <li><span class="pastille pastille--bus">Bus</span><span>Bus 26 et 96</span></li>
+    </ul>
+    <h3>Horaires</h3>
+    <p>Du lundi au vendredi, de 8 h à 20 h</p>
+  </div>
+  <div class="acces-plan">
+    <div class="plan-cadre">
+    <svg class="plan plan--grand" viewBox="0 0 400 230" role="img" aria-label="Plan schématique, sans échelle" data-fx="trace" data-effet="metro-trace">
+      <path class="plan-rue" d="M70 210 C 120 190 170 170 230 120"/>
+      <path class="plan-ligne plan-ligne--2" data-fx-trait d="M60 10 C 70 80 72 140 80 220"/>
+      <path class="plan-ligne" data-fx-trait d="M10 96 C 80 92 150 86 210 80 S 300 56 390 30"/>
+      <circle class="plan-station" cx="210" cy="80" r="7"/>
+      <circle class="plan-station" cx="330" cy="46" r="7"/>
+      <circle class="plan-station plan-station--2" cx="76" cy="170" r="7"/>
+      <circle class="plan-cabinet" cx="196" cy="150" r="10"/>
+      <text x="222" y="104" class="plan-texte">Pyrénées</text>
+      <text x="322" y="74" class="plan-texte">Jourdain</text>
+      <text x="92" y="166" class="plan-texte">Couronnes</text>
+      <text x="214" y="160" class="plan-texte plan-texte--fort">76 rue de la Mare</text>
+      <text x="14" y="86" class="plan-texte plan-texte--ligne">11</text>
+      <text x="40" y="26" class="plan-texte plan-texte--ligne">2</text>
+    </svg>
+    </div>
+    <p class="plan-legende">Plan schématique, sans échelle</p>
+  </div>
+  <div class="acces-photos">
+    <figure class="media acces-media" data-anime="rideau" style="--cadrage:50% 55%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cabinet-fenetre-1168.webp" srcset="/assets/images/cabinet-fenetre-480.webp 480w, /assets/images/cabinet-fenetre-640.webp 640w, /assets/images/cabinet-fenetre-1168.webp 1168w" sizes="(max-width: 760px) 50vw, 24vw" alt="Le cabinet vu depuis l&#39;entrée : fauteuils et grande fenêtre" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <figure class="media acces-media acces-media--decale" data-fx="parallaxe" style="--cadrage:50% 60%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/cabinet-fauteuils-1168.webp" srcset="/assets/images/cabinet-fauteuils-480.webp 480w, /assets/images/cabinet-fauteuils-640.webp 640w, /assets/images/cabinet-fauteuils-1168.webp 1168w" sizes="(max-width: 760px) 50vw, 24vw" alt="Deux fauteuils face à face devant le mur de pierre du cabinet" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="avant fond-nuit" id="avant">
+  <div class="conteneur avant-grille">
+    <div class="avant-tete">
+      <p class="surtitre">Avant de réserver</p>
+      <h2 data-anime="lignes">Les questions qu’on se pose</h2>
+      <p class="section-texte" data-anime>Ce qu’il faut savoir avant une première séance, d’après la pratique de Laurie.</p>
+    </div>
+    <div class="charte-liste" data-anime="cascade">
+      <details class="engagement"><summary>Combien de séances faut-il ?</summary><p>En moyenne 3 à 5, espacées d’environ deux semaines. Le nombre varie selon chacun, et aucun rendez-vous n’est imposé : vous décidez de la suite à chaque séance.</p></details><details class="engagement"><summary>Combien coûte une séance ?</summary><p>100 € la séance d’environ 1 h, au cabinet ou en visio. Paiement par carte, Lydia, Wero, espèces ou chèque.</p></details><details class="engagement"><summary>Est-ce remboursé ?</summary><p>Certaines mutuelles remboursent une partie des séances : renseignez-vous auprès de la vôtre.</p></details><details class="engagement"><summary>Et en visio ?</summary><p>La séance se déroule comme au cabinet. Prévoyez un endroit calme et confortable, et une bonne connexion internet.</p></details><details class="engagement"><summary>Les adolescents peuvent-ils venir ?</summary><p>Oui : les séances sont individuelles, pour adultes et adolescents.</p></details><details class="engagement"><summary>Et si je dois annuler ?</summary><p>Une séance annulée ou reportée moins de 48 h avant est due, sauf cas de force majeure.</p></details><details class="engagement"><summary>L’hypnose remplace-t-elle un médecin ?</summary><p>Non. C’est une démarche complémentaire : ni diagnostic, ni prescription, ni traitement. Laurie oriente vers un professionnel de santé quand c’est nécessaire.</p></details>
+      <p class="avant-lien"><a href="/hypnose#deroule" class="lien-fleche" data-libelle="L&#39;hypnose et la séance">Comment se passe une séance</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p><strong>Hypnose Paris 20</strong><br>Laurie Le Borgès · Hypnothérapeute certifiée EMDR · formatrice</p>
+      <p>76 rue de la Mare, 75020 Paris<br><a href="tel:+33683980124">06 83 98 01 24</a><br><a href="mailto:contact@hypnose-paris-20.com">contact@hypnose-paris-20.com</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/hypnose" data-libelle="L&#39;hypnose et la séance">L&#39;hypnose et la séance</a></li><li><a href="/emdr" data-libelle="EMDR-RITMO">EMDR-RITMO</a></li><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Pratique</strong></p>
+      <p>Du lundi au vendredi, de 8 h à 20 h<br>Cabinet ouvert à toutes et à tous, sans discrimination.</p>
+      <ul>
+        <li><a href="https://calendly.com/hypnose-paris-20" target="_blank" rel="noopener" aria-label="Réserver une séance en ligne (Calendly, nouvel onglet)">Réserver en ligne ↗</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur"><p class="pied-garde">L&#39;hypnose ne remplace pas un avis médical. Laurie Le Borgès n&#39;est ni médecin, ni psychologue, ni psychothérapeute.</p></div>
+  <div class="conteneur pied-bas"><ul class="pied-mentions"><li>Mentions légales : à compléter</li><li>Politique de confidentialité : à compléter</li></ul><p>Maquette de démonstration : formulaire et réservation simulés.</p><p>© Laurie Le Borgès · Hypnose Paris 20</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33683980124">Appeler</a>
+  <a class="bouton" href="/contact#reserver" data-libelle="Contact">Réserver</a>
+</div>
+</body>
+</html>

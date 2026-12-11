@@ -1,0 +1,14 @@
+{
+ "id": "20261211-181520-rapide",
+ "date": "2026-12-11T17:19:29.425Z",
+ "date_locale": "2026-12-11T18:19:29+01:00",
+ "niveau": "rapide",
+ "pages": "toutes",
+ "etapes": "toutes",
+ "version": "1",
+ "echecs": 8,
+ "aRegarder": 15,
+ "nonLances": 1,
+ "manquants": 0,
+ "statut": "échecs"
+}

@@ -1,0 +1,41 @@
+{
+  "siteActuel": "www.hypnose-paris-20.com",
+  "pagesTypes": [
+    "/",
+    "/hypnose",
+    "/emdr",
+    "/accompagnements",
+    "/contact"
+  ],
+  "effets": [
+    "suivez-la-lumiere",
+    "halo-respire",
+    "themes-allumes",
+    "idees-rayees",
+    "seance-tracee",
+    "note-compte",
+    "metro-trace",
+    "visio-ecran",
+    "lumiere-revient",
+    "fil-etapes",
+    "rythme-semaines",
+    "trois-stimulations",
+    "filtre-familles",
+    "numero-ecrit",
+    "bande-lumiere",
+    "atelier-respire"
+  ],
+  "lieuxReels": [
+    "Paris 20e",
+    "rue de la Mare",
+    "Belleville",
+    "Jourdain",
+    "Pyrénées",
+    "Couronnes"
+  ],
+  "momentGestes": [
+    ".moment-zone--d",
+    ".moment-zone--g",
+    ".moment-zone--d"
+  ]
+}

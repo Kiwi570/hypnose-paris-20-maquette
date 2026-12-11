@@ -1,0 +1,144 @@
+[
+ {
+  "source": "recu/hypnose-paris-20-laurie.jpg",
+  "nom": "laurie-fauteuil",
+  "role": "ouverture",
+  "ratio": "4:5",
+  "mobile": "4:5",
+  "page": "index",
+  "beaute": 4,
+  "alt": "Laurie Le Borgès, hypnothérapeute, assise dans un fauteuil bleu devant un mur de pierre",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ]
+ },
+ {
+  "source": "recu/laurie-borges-hypnose-paris.jpg",
+  "nom": "laurie-debout",
+  "role": "portrait",
+  "ratio": "4:5",
+  "page": "emdr",
+  "beaute": 4,
+  "alt": "Laurie Le Borgès debout dans l’embrasure d’une porte"
+ },
+ {
+  "source": "recu/seance-hypnose-paris-20.jpg",
+  "nom": "cabinet-salle",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "page": "hypnose",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "alt": "La salle du cabinet : mur de pierre, fenêtre, fauteuils et plantes"
+ },
+ {
+  "source": "recu/cabinet-hypnose-paris-20-2.jpg",
+  "nom": "cabinet-fauteuils",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "alt": "Deux fauteuils face à face dans le cabinet, devant le mur de pierre"
+ },
+ {
+  "source": "recu/visuel-cabinet-hypnose-paris.jpg",
+  "nom": "cabinet-fenetre",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "contact",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "alt": "Le cabinet vu depuis l’entrée, fauteuils et grande fenêtre"
+ },
+ {
+  "source": "recu/arche-hypnose-certification-praticien.jpg",
+  "nom": "label-arche",
+  "role": "logo-client",
+  "alt": "Praticien recommandé par ARCHE Formation"
+ },
+ {
+  "source": "recu/grok/domaine-bien-etre.jpg",
+  "nom": "grok/domaine-bien-etre",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "index",
+  "emplacement": "Accueil et Accompagnements · carte « Bien-être » (stress, sommeil, estime de soi)",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "scene": "a crumpled white linen pillow and a folded wool blanket at dawn, a ceramic cup of herbal tea with a thin wisp of steam on a pale wooden stool beside it",
+  "alt": "Oreiller de lin et tasse de tisane fumante dans la lumière du matin",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/domaine-comportement.jpg",
+  "nom": "grok/domaine-comportement",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "index",
+  "emplacement": "Accueil et Accompagnements · carte « Changer un comportement » (phobies, tabac, poids, peau)",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "scene": "a tall window flung open, a sheer white curtain lifting in a light breeze, a small green plant on the sill, fresh morning air",
+  "alt": "Fenêtre ouverte, voilage soulevé par la brise",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/domaine-difficultes.jpg",
+  "nom": "grok/domaine-difficultes",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "index",
+  "emplacement": "Accueil et Accompagnements · carte « Traverser une épreuve » (deuil, séparation, traumatismes)",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "scene": "a small loose bouquet of wild meadow flowers in a plain glass of water on a windowsill, warm late golden light, gentle and consoling",
+  "alt": "Petit bouquet de fleurs des champs dans un verre d'eau, lumière dorée",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/domaine-performances.jpg",
+  "nom": "grok/domaine-performances",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "index",
+  "emplacement": "Accueil et Accompagnements · carte « Se préparer, performer » (concentration, trac, mémorisation)",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "scene": "an empty small theatre stage seen from the wings, one soft warm spotlight circle on the bare wooden floor, dark velvet curtain edge in the foreground, calm and inviting",
+  "alt": "Scène vide, un cercle de lumière chaude sur le plancher",
+  "beaute": 4,
+  "cadrage": [
+   60,
+   62
+  ]
+ },
+ {
+  "source": "recu/grok/accompagnements-ouverture.jpg",
+  "nom": "grok/accompagnements-ouverture",
+  "role": "ouverture",
+  "page": "accompagnements",
+  "emplacement": "Accompagnements · ouverture",
+  "priorite": "Indispensable",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "gabarit": "texture",
+  "consigne_scene": "Macro photograph of a single drop of warm peach-coloured ink blooming slowly in perfectly clear water against a deep dark slate background, delicate swirling tendrils and soft cloud shapes on the right, plenty of calm empty dark space on the left",
+  "alt": "Goutte d'encre pêche qui s'épanouit dans l'eau sombre",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/404.jpg",
+  "nom": "grok/404",
+  "role": "404",
+  "page": "404",
+  "emplacement": "Page introuvable · image de tête",
+  "priorite": "Conseillée",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "gabarit": "404",
+  "alt": "Horizon légèrement penché sur une eau immobile à l'aube",
+  "beaute": 4
+ }
+]

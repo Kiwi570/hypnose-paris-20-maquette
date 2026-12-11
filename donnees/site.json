@@ -1,0 +1,42 @@
+{
+  "nom": "Hypnose Paris 20",
+  "adresse": "https://hypnose-paris-20-maquette.vercel.app",
+  "siteActuel": "www.hypnose-paris-20.com",
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "hypnose",
+    "emdr",
+    "accompagnements",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "contact",
+    "ancre": "reserver"
+  },
+  "couleurs": {
+    "fond": "#0f1a1d",
+    "texte": "#eef1ee",
+    "voile": "#0f1a1d",
+    "theme": "#0f1a1d",
+    "ouverture": "#0b1416",
+    "menu": "#0f1a1d"
+  },
+  "formeVoile": "rideau",
+  "contact": {
+    "telephone": "06 83 98 01 24",
+    "telephoneLien": "+33683980124",
+    "email": "contact@hypnose-paris-20.com",
+    "adresse": "76 rue de la Mare, 75020 Paris"
+  },
+  "reservation": "https://calendly.com/hypnose-paris-20",
+  "polices": [
+    "/assets/fonts/noto-serif-display-latin-300-normal.woff2",
+    "/assets/fonts/albert-sans-latin-400-normal.woff2"
+  ],
+  "imagePartage": "laurie-fauteuil-1280.webp",
+  "curseur": true
+}
