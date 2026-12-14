@@ -55,7 +55,7 @@ export default (c) => {
       <button type="button" class="puce" data-mode="son" aria-pressed="false">${c.t('accueil.moment.modeSon')}</button>
       <button type="button" class="puce" data-mode="tape" aria-pressed="false">${c.t('accueil.moment.modeTape')}</button>
     </div>
-    <p class="moment-aide" aria-live="polite" data-aide-defaut="${c.s('accueil.moment.aide')}" data-aide-son="${c.s('accueil.moment.son')}">${c.t('accueil.moment.aide')}</p>
+    <p class="moment-aide" aria-live="polite" data-aide-defaut="${c.s('accueil.moment.aide')}" data-aide-son="${c.s('accueil.moment.son')}" data-aide-apres="${c.s('accueil.moment.apres')}">${c.t('accueil.moment.aide')}</p>
     <div class="moment-fin">
       <p>${c.t('accueil.moment.fin')}</p>
       ${c.lien('emdr', { classe: 'lien-fleche', texte: c.t('accueil.moment.lien') })}
@@ -156,6 +156,7 @@ export default (c) => {
     </div>
     <div class="venir-grille">
       <article class="venir-carte">
+        ${c.media({ nom: 'cabinet-salle', alt: c.s('hypnose.tete.alt'), cadrage: '55% 50%', classe: 'venir-media', ratio: '16 / 9', sizes: '(max-width: 760px) 100vw, 44vw', attrs: 'data-anime="rideau"' })}
         <h3>${c.t('accueil.venir.cabinetTitre')}</h3>
         <svg class="plan" viewBox="0 0 400 230" role="img" aria-label="${c.s('accueil.venir.plan')}" data-fx="trace" data-effet="metro-trace">
           <path class="plan-rue" d="M70 210 C 120 190 170 170 230 120"/>

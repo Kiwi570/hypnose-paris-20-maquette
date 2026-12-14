@@ -1,6 +1,6 @@
 /* Hypnose Paris 20 · effets propres au projet. Le socle gère l'ouverture, les transitions, l'en-tête, le menu, les boucles,
    les mesures et la bibliothèque d'effets (posés par attributs dans les pages). Chaque effet propre porte data-effet="nom". */
-import { demarrer, boucle, etat, versObjet, quand } from './socle/index.js?v=2';
+import { demarrer, boucle, etat, versObjet, quand } from './socle/index.js?v=3';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -52,10 +52,11 @@ function lumiere() {
   mesurer();
   window.addEventListener('resize', mesurer, { passive: true });
 
+  let echelle = 1;
   const placerPoint = () => {
     const marge = largeur * (ecranEtroit() ? 0.06 : 0.08);
     const x = marge + (pos + 1) / 2 * (largeur - 2 * marge);
-    pointEl.style.transform = `translate3d(${x.toFixed(1)}px, 0, 0)`;
+    pointEl.style.transform = `translate3d(${x.toFixed(1)}px, 0, 0) scale(${echelle.toFixed(3)})`;
   };
   const dessiner = (t) => {
     const agite = tension * 6;
@@ -85,7 +86,7 @@ function lumiere() {
     if (mode === 'tape') { const m = mains[cote]; m.classList.add('tape'); setTimeout(() => m.classList.remove('tape'), 260); }
     if (tensionCible <= 0.001 && !sec.classList.contains('calme')) {
       sec.classList.add('calme');
-      aide.textContent = $('.moment-etat', sec).textContent;
+      aide.textContent = `${$('.moment-etat', sec).textContent}. ${aide.dataset.aideApres}`;
     }
   };
   const choisirMode = (m) => {
@@ -128,7 +129,11 @@ function lumiere() {
 
   placerPoint(); dessiner(0);
   boucle(scene, (dt, t) => {
-    if (!touche && !auto && visibleDepuis && performance.now() - visibleDepuis > 1800) auto = true;
+    const calme = sec.classList.contains('calme');
+    if (!touche && !auto && !calme && visibleDepuis && performance.now() - visibleDepuis > 1800) auto = true;
+    /* Au calme : le va-et-vient s'arrête, le point vient se poser au centre de la ligne et s'agrandit. */
+    if (calme) { auto = false; posCible = 0; }
+    echelle += ((calme ? 1.7 : 1) - echelle) * Math.min(1, dt * 3);
     if (auto) {
       phase += dt;
       pos = -Math.cos((phase / PERIODE) * Math.PI * 2);
@@ -268,6 +273,10 @@ function troisStimulations() {
 function filtreFamilles() {
   const boutons = $$('button[data-famille]'), cartes = $$('.sujet[data-famille]'), etatEl = $('.filtres-etat');
   if (!boutons.length) return;
+  /* Longueur du passage de la lumière au survol de chaque carte. */
+  const longueurs = () => cartes.forEach((li) => li.style.setProperty('--l', Math.max(0, li.clientWidth - 54) + 'px'));
+  longueurs();
+  window.addEventListener('resize', longueurs, { passive: true });
   const appliquer = (f, anime = true) => {
     boutons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.famille === f)));
     const montrer = () => {

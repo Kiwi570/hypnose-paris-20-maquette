@@ -1,5 +1,17 @@
 # Hypnose Paris 20 · maquette
 
+## v3 · 14 décembre 2026
+
+Nouvelle revue de l'expérience complète, puis audit complet.
+
+- Le moment « Suivez la lumière » a une vraie fin :
+  - quand le nœud est dénoué, le va-et-vient s'arrête, la lumière vient se poser au centre de la ligne et grandit ;
+  - la consigne invite à rejouer ou à essayer une autre stimulation ;
+  - sur ordinateur, les zones gauche et droite s'éclairent au survol, et les boutons « Gauche » et « Droite » sont plus grands.
+- L'accueil montre enfin le cabinet : la vraie photo de la salle ouvre la carte « Au cabinet », au-dessus du plan.
+- Accompagnements : au survol d'une carte, la lumière la traverse de gauche à droite et revient, comme une stimulation bilatérale.
+- Contact : les deux photos du cabinet sont plus grandes dans la partie Accès.
+
 ## v2 · 11 décembre 2026
 
 Revue complète de l'expérience, puis audit complet : 13 tailles, tous les modes, toutes les pages, sans aucun échec.

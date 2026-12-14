@@ -268,7 +268,7 @@
           "etape": "v2 : livraison",
           "budget": 0,
           "debut": "2026-12-11T20:43:01+01:00",
-          "fin": "",
+          "fin": "2026-12-11T20:43:10+01:00",
           "horloge": true
         }
       ],
@@ -307,6 +307,88 @@
         ],
         "premierPassage": {
           "id": "20261211-202222-complet",
+          "echecs": 0,
+          "parControle": {}
+        }
+      },
+      "effetsRetires": [],
+      "notes": ""
+    },
+    {
+      "version": 3,
+      "skill": "v11.2.4",
+      "perimetre": [],
+      "etapes": [
+        {
+          "etape": "v3 : revue complète",
+          "budget": 0,
+          "debut": "2026-12-14T23:41:21+01:00",
+          "fin": "2026-12-14T23:43:31+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "v3 : audit complet",
+          "budget": 0,
+          "debut": "2026-12-14T23:43:31+01:00",
+          "fin": "2026-12-15T00:06:11+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "v3 : livraison",
+          "budget": 0,
+          "debut": "2026-12-15T00:06:11+01:00",
+          "fin": "",
+          "horloge": true
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 0,
+      "modules": [],
+      "moment": {
+        "famille": "",
+        "phrase": "",
+        "forme": "",
+        "avance": "",
+        "minutes": 0
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "",
+        "echecsPremierPassage": 0,
+        "passes": 2,
+        "minutesDePasses": 22,
+        "relances": 0,
+        "corrections": [],
+        "passesNotees": [
+          {
+            "id": "20261214-234331-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-14T23:43:31+01:00",
+            "fin": "2026-12-14T23:45:18+01:00",
+            "minutes": 1.8,
+            "echecs": 0,
+            "aRegarder": 1,
+            "statut": "INCOMPLET",
+            "parControle": {}
+          },
+          {
+            "id": "20261214-234533-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-14T23:45:33+01:00",
+            "fin": "2026-12-15T00:05:58+01:00",
+            "minutes": 20.4,
+            "echecs": 0,
+            "aRegarder": 28,
+            "statut": "complet",
+            "parControle": {}
+          }
+        ],
+        "premierPassage": {
+          "id": "20261214-234331-complet",
           "echecs": 0,
           "parControle": {}
         }

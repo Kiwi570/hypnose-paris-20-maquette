@@ -1,0 +1,1395 @@
+{
+  "echecs": [],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "ouverture",
+      "raison": "page.evaluate: Target page, context or browser has been closed",
+      "etape": "ouverture"
+    },
+    {
+      "controle": "mesures / 320×568 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 375×667 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 390×844 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 844×390 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 768×1024 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1024×768 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1000×560 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1280×720 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1366×768 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1440×900 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1728×1000 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1920×1080 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 2560×1440 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 320×568 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 320×568 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 375×667 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 375×667 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 390×844 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 390×844 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 844×390 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 844×390 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 768×1024 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 768×1024 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1024×768 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1024×768 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1000×560 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1000×560 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1280×720 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1280×720 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1366×768 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1366×768 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1440×900 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1440×900 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1728×1000 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1728×1000 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1920×1080 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 1920×1080 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 2560×1440 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 2560×1440 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 320×568 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 375×667 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 390×844 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 844×390 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 768×1024 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1024×768 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1000×560 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1280×720 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1366×768 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1440×900 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1728×1000 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1920×1080 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 2560×1440 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 320×568 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 320×568 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 375×667 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 375×667 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 390×844 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 390×844 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 844×390 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 844×390 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 768×1024 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 768×1024 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1024×768 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1024×768 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1000×560 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1000×560 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1280×720 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1280×720 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1366×768 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1366×768 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1440×900 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1440×900 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1728×1000 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1728×1000 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1920×1080 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 1920×1080 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 2560×1440 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /404 2560×1440 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 320×568 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 375×667 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 390×844 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 844×390 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 768×1024 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1024×768 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1000×560 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1280×720 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1366×768 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1440×900 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1728×1000 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1920×1080 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 2560×1440 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 320×568 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 320×568 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 375×667 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 375×667 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 390×844 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 390×844 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 844×390 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 844×390 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 768×1024 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 768×1024 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1024×768 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1024×768 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1000×560 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1000×560 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1280×720 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1280×720 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1366×768 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1366×768 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1440×900 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1440×900 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1728×1000 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1728×1000 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1920×1080 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 1920×1080 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 2560×1440 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /accompagnements 2560×1440 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 320×568 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 375×667 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 390×844 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 844×390 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 768×1024 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1024×768 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1000×560 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1280×720 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1366×768 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1440×900 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1728×1000 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1920×1080 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 2560×1440 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 320×568 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 320×568 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 375×667 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 375×667 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 390×844 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 390×844 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 844×390 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 844×390 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 768×1024 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 768×1024 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1024×768 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1024×768 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1000×560 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1000×560 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1280×720 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1280×720 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1366×768 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1366×768 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1440×900 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1440×900 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1728×1000 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1728×1000 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1920×1080 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 1920×1080 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 2560×1440 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /contact 2560×1440 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 320×568 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 375×667 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 390×844 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 844×390 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 768×1024 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1024×768 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1000×560 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1280×720 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1366×768 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1440×900 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1728×1000 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1920×1080 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 2560×1440 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 320×568 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 320×568 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 375×667 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 375×667 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 390×844 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 390×844 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 844×390 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 844×390 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 768×1024 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 768×1024 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1024×768 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1024×768 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1000×560 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1000×560 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1280×720 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1280×720 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1366×768 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1366×768 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1440×900 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1440×900 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1728×1000 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1728×1000 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1920×1080 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 1920×1080 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 2560×1440 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /emdr 2560×1440 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 320×568 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 375×667 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 390×844 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 844×390 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 768×1024 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1024×768 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1000×560 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1280×720 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1366×768 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1440×900 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1728×1000 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1920×1080 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 2560×1440 normal",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 320×568 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 320×568 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 375×667 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 375×667 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 390×844 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 390×844 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 844×390 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 844×390 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 768×1024 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 768×1024 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1024×768 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1024×768 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1000×560 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1000×560 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1280×720 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1280×720 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1366×768 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1366×768 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1440×900 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1440×900 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1728×1000 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1728×1000 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1920×1080 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 1920×1080 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 2560×1440 sansWebgl",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures /hypnose 2560×1440 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures:balayage",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "film de l'ouverture / 1366×768",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de l'ouverture /accompagnements 1366×768",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de l'ouverture /contact 1366×768",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de l'ouverture /emdr 1366×768",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de l'ouverture /hypnose 1366×768",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de la transition depuis / 1366×768",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de la transition depuis /accompagnements 1366×768",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de la transition depuis /contact 1366×768",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de la transition depuis /emdr 1366×768",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de la transition depuis /hypnose 1366×768",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de l'ouverture / 390×844",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de l'ouverture /accompagnements 390×844",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de l'ouverture /contact 390×844",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de l'ouverture /emdr 390×844",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de l'ouverture /hypnose 390×844",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de la transition depuis / 390×844",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de la transition depuis /accompagnements 390×844",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de la transition depuis /contact 390×844",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de la transition depuis /emdr 390×844",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de la transition depuis /hypnose 390×844",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "bords de l’écran / 1366×768",
+      "raison": "page.evaluate: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "bords"
+    },
+    {
+      "controle": "bords de l’écran /accompagnements 1366×768",
+      "raison": "page.evaluate: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "bords"
+    },
+    {
+      "controle": "bords de l’écran /contact 1366×768",
+      "raison": "page.evaluate: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "bords"
+    },
+    {
+      "controle": "bords de l’écran /emdr 1366×768",
+      "raison": "cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page (3 tentatives)",
+      "etape": "bords"
+    },
+    {
+      "controle": "bords de l’écran /hypnose 1366×768",
+      "raison": "page.evaluate: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "bords"
+    },
+    {
+      "controle": "bords de l’écran / 1920×1080",
+      "raison": "page.evaluate: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "bords"
+    },
+    {
+      "controle": "parcours:intro",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "parcours"
+    },
+    {
+      "controle": "parcours:menu",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "parcours"
+    },
+    {
+      "controle": "parcours:liens",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "parcours"
+    },
+    {
+      "controle": "parcours:hauteur",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "parcours"
+    },
+    {
+      "controle": "ecran",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "ecran"
+    },
+    {
+      "controle": "fluidite",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "fluidite"
+    },
+    {
+      "controle": "mouvement",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mouvement"
+    },
+    {
+      "controle": "vitesse",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "vitesse"
+    },
+    {
+      "controle": "captures",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "captures"
+    },
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "objet d’ouverture": 5,
+    "intro vers l’objet": 1,
+    "moment de l’accueil": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=3",
+    "Journal v3 : 1 étape(s) notée(s), 2 min de travail, 0 min d’attente de l’utilisateur.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Bords de l’écran : 0 images d’intro, 0 de voile et 0 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux."
+  ],
+  "grille": []
+}
